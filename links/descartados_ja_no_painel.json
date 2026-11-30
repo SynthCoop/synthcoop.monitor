@@ -326,5 +326,23 @@
   "titulo_generico": true,
   "descoberto_em": "2026-11-26",
   "evento_base": "BR26-070"
+ },
+ {
+  "url": "https://www.blognossavoz.com.br/news/78453",
+  "url_original": "https://news.google.com/rss/articles/CBMiVEFVX3lxTE1LaHN2MkhqNXhwM1RIZzZ3V19GVWwzS2ZlcEZJUUdSMDdjLXVrNTVKRWxmaTVXcDNZdFhRd19sSUtHdFJoTUxrQWdvcnRSZk5falNaVw?oc=5",
+  "titulo": "PRF apreende 798 comprimidos de rebite após motorista tentar fugir de fiscalização na BR-232 em Salgueiro",
+  "data_pub": "2026-11-24",
+  "fonte": "https://www.blognossavoz.com.br",
+  "tipo": "Imprensa",
+  "substancias": [
+   "Anfetamina (rebite)"
+  ],
+  "trecho": "",
+  "alerta_ice": false,
+  "data_fato": "",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "descoberto_em": "2026-11-30",
+  "evento_base": "BR26-083"
  }
 ]
