@@ -119,5 +119,64 @@
   "esfera": "Estadual",
   "equipamentos": [],
   "riscos": []
+ },
+ {
+  "url": "https://www.agenciasp.sp.gov.br/seguranca-publica/policia-civil-desativa-dois-laboratorios-clandestinos-e-apreende-mais-de-88-quilos-de-cocaina-no-interior-de-sp/",
+  "url_original": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxNTi1JN3ZlX0o2UERLYVpBX0NWc01LQmxSbGFlbHZfQVpNMzlRZzdDNWcxSzBpVFN4Tmx3bjd6T0NOamlJR3BCVFVwWmZVVHk0cnQ3ZGFOUkVaaF9OaHdNQ19IMnRINVBTVUxyRjlIYWFSZW5GNVVBbnlMTVkxay1HRkp4MDlMY0RKQ3g5U1pab0hMQmdmeWtwSXRaeHEyb3FCVzZlcGJYOF9uWjFJOWY0MW1qamNRMTlhU2t6cDV4MTBFZWhRUVNZcWU0Si1CUDZ4VnJtejNfQ1RZV1Z0dlpOZGQycS1tdF9qeUhoeC1Ta0hpb3JV?oc=5",
+  "titulo": "Polícia Civil desativa dois laboratórios clandestinos e apreende mais de 88 quilos de cocaína no interior de SP",
+  "fonte": "agenciasp.sp.gov.br",
+  "tipo": "Oficial",
+  "data_pub": "2026-12-02",
+  "data_fato": "2026-12-02",
+  "alerta_data": "",
+  "trecho": "Polícia Civil desativa dois laboratórios clandestinos e apreende mais de 88 quilos de cocaína no interior de SP A Polícia Civil de São Paulo realizou nesta quarta-feira (2), a Operação “Sufoco”, nos municípios de Hortolândia e Campinas, no interior do Estado. A ação resultou na prisão em flagrante de seis suspeitos e 95,7 quilos de entorpecentes apreendidos. As ações foram organizadas pela Delegacia de Investigações Sobre Entorpecentes (Dise) de Americana e contaram com o apoio de equipes da Delegacia de Investigações Gera",
+  "so_titulo": false,
+  "ja_registrado": null,
+  "substancias": [],
+  "tipo_lab": "Processamento, corte e embalagem",
+  "tipos_citados": [
+   "Processamento, corte e embalagem"
+  ],
+  "grupo_droga": [
+   "Sintética",
+   "Cocaína/crack"
+  ],
+  "drogas_alvo": [
+   "Ecstasy/MDMA"
+  ],
+  "escala": "Não informado",
+  "tipo_local": "Comércio",
+  "situacao": "Não informado",
+  "esfera": "Estadual + Judiciário/MP",
+  "equipamentos": [],
+  "riscos": []
+ },
+ {
+  "url": "https://novalima.news/choque-prende-motorista-com-14-toneladas-de-produtos-usados-no-refino-de-cocaina-em-campo-grande/",
+  "url_original": "https://news.google.com/rss/articles/CBMiuwFBVV95cUxQNXJfZVozeWgxSmZPcHdJcGJPMGdVZk9JQkZBaVVGSTVuekY5a2NUa29yUnkyajlRZkJlUlcwcEY0VUdiclR6SU1RaE1QcVk2MnhIdXJUTHlHOTFPbmt3cmVWSXMyaWZJZ1R0RlQwU0pjZzNhcWFCY21oeE9zMFJvTUctbklzVmdXdFJZNnZtR2czTWV5T1dtYkc1Z2ZmVXdNQ3JLT293ZWJDRFhNYjlRSmFYVUlNNmJGMHA0?oc=5",
+  "titulo": "Choque prende motorista com 14 toneladas de produtos usados no refino de cocaína em Campo Grande",
+  "fonte": "https://novalima.news",
+  "tipo": "Imprensa",
+  "data_pub": "2026-11-29",
+  "data_fato": "",
+  "alerta_data": "",
+  "trecho": "O Batalhão de Polícia Militar de Choque (BPChoque) apreendeu aproximadamente 14 toneladas de produtos químicos utilizados no preparo e refino de cocaína na noite de ontem (28), durante a Operação Protetor, na região do Distrito Industrial do Indubrasil, nas proximidades da BR-262, em Campo Grande. A ação resultou na prisão de um homem e na apreensão de um caminhão e uma carreta. A ação teve início após as equipes receberem informações da Força Integrada de Combate ao Crime Organizado (FICCO) sobre uma carga suspeita de produtos químicos que estaria deixando Campo Grande com destino à Bolívia. Diante das informações, os policiai",
+  "so_titulo": false,
+  "ja_registrado": null,
+  "substancias": [],
+  "tipo_lab": "Refino de cocaína",
+  "tipos_citados": [
+   "Refino de cocaína"
+  ],
+  "grupo_droga": [
+   "Cocaína/crack"
+  ],
+  "drogas_alvo": [],
+  "escala": "Industrial",
+  "tipo_local": "Galpão/indústria",
+  "situacao": "Não informado",
+  "esfera": "Federal + Estadual",
+  "equipamentos": [],
+  "riscos": []
  }
 ]
