@@ -35,11 +35,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 5107602
+  "cod_ibge": 5107602,
+  "origem": "Rio Branco/AC",
+  "origem_uf": "AC",
+  "origem_pais": "Brasil",
+  "destino": "Goiânia/GO",
+  "destino_uf": "GO",
+  "destino_pais": "Brasil"
  },
  {
   "id": "BR26-059-1",
@@ -67,21 +73,27 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "gcd.com.br",
   "fonte_url": "https://www.gcd.com.br/alto-vale/prf-flagra-caminhoneiro-com-comprimidos-de-rebite-na-br-470-em-ibirama/",
-  "observacoes": "BR-470. Caminhoneiro de 27 anos abordado após ultrapassagem proibida; responderá por porte para consumo (encaminhado à DP de Rio do Sul).",
+  "observacoes": "BR-470. Caminhoneiro de 27 anos abordado após ultrapassagem proibida; responderá por porte para consumo (encaminhado à DP de Rio do Sul). TCO por porte para consumo.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "0 (TCO por porte para consumo)",
+  "presos_qtd": "0",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Porte para consumo",
   "lote": 5,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 4206900
+  "cod_ibge": 4206900,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-055-1",
@@ -109,21 +121,27 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "opovo.com.br",
   "fonte_url": "https://www.opovo.com.br/noticias/ceara/tiangua/2026/01/19/tiangua-prf-apreende-90-comprimidos-de-anfetamina-em-motocicleta.html",
-  "observacoes": "BR-222, km 313. TCO e termo de comparecimento.",
+  "observacoes": "BR-222, km 313. TCO e termo de comparecimento. TCO por porte para consumo.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "0 (TCO por porte para consumo)",
+  "presos_qtd": "0",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Porte para consumo",
   "lote": 5,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 2313401
+  "cod_ibge": 2313401,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-056-1",
@@ -161,7 +179,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 5,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "g1.globo.com",
@@ -170,7 +188,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 2504009
+  "cod_ibge": 2504009,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-002-1",
@@ -208,7 +232,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "sonoticias.com.br",
@@ -221,7 +245,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5107925
+  "cod_ibge": 5107925,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-003-1",
@@ -259,11 +289,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 3518800
+  "cod_ibge": 3518800,
+  "origem": "Joanesburgo (África do Sul)",
+  "origem_uf": "",
+  "origem_pais": "África do Sul",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "qtd_kg": null,
@@ -282,7 +318,7 @@
   "arma": "Não informado",
   "dinheiro_txt": "Não informado",
   "armas": "Não informado",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "ano": 2026,
   "orgaos_envolvidos": "PRF",
   "dinheiro_valor": null,
@@ -302,10 +338,16 @@
   "presos": "Sim",
   "dinheiro": "Não informado",
   "confianca": "Média",
-  "novo": "Novo",
+  "novo": "",
   "evento_id": "BR26-085",
   "mes": 2,
-  "data_br": "19/02/2026"
+  "data_br": "19/02/2026",
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "qtd_kg": null,
@@ -324,7 +366,7 @@
   "arma": "Não informado",
   "dinheiro_txt": "Não informado",
   "armas": "Não informado",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "ano": 2026,
   "orgaos_envolvidos": "PRF",
   "dinheiro_valor": null,
@@ -344,10 +386,16 @@
   "presos": "Sim",
   "dinheiro": "Não informado",
   "confianca": "Média",
-  "novo": "Novo",
+  "novo": "",
   "evento_id": "BR26-085",
   "mes": 2,
-  "data_br": "19/02/2026"
+  "data_br": "19/02/2026",
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "qtd_kg": null,
@@ -355,7 +403,7 @@
   "fonte_url": "https://g1.globo.com/to/tocantins/noticia/2026/02/25/prf-apreende-mais-de-700-kg-de-drogas-transportadas-em-cabine-de-caminhao-na-br-153-no-tocantins.ghtml",
   "tipo_ocorrencia": "Tráfico",
   "substancia": "Anfetamina (rebite)",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "atitudeto.com.br",
@@ -398,7 +446,13 @@
   "novo": "",
   "classe": "Droga sintética",
   "sintetica": "Sim",
-  "dinheiro": "Não informado"
+  "dinheiro": "Não informado",
+  "origem": "Goiânia/GO",
+  "origem_uf": "GO",
+  "origem_pais": "Brasil",
+  "destino": "Região Norte",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-053-1",
@@ -436,7 +490,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 5,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "novonoticias.com.br",
@@ -449,7 +503,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 2408102
+  "cod_ibge": 2408102,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "qtd_kg": null,
@@ -468,7 +528,7 @@
   "arma": "Não informado",
   "dinheiro_txt": "Não informado",
   "armas": "Não informado",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "ano": 2026,
   "orgaos_envolvidos": "Receita Federal (cães de faro)",
   "dinheiro_valor": null,
@@ -488,10 +548,16 @@
   "presos": "Não informado",
   "dinheiro": "Não informado",
   "confianca": "Média",
-  "novo": "Novo",
+  "novo": "",
   "evento_id": "BR26-084",
   "mes": 3,
-  "data_br": "10/03/2026"
+  "data_br": "10/03/2026",
+  "origem": "Rio de Janeiro/RJ",
+  "origem_uf": "RJ",
+  "origem_pais": "Brasil",
+  "destino": "Fortaleza/CE",
+  "destino_uf": "CE",
+  "destino_pais": "Brasil"
  },
  {
   "qtd_kg": 0.5,
@@ -510,7 +576,7 @@
   "arma": "Não informado",
   "dinheiro_txt": "Não informado",
   "armas": "Não informado",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "ano": 2026,
   "orgaos_envolvidos": "Receita Federal (cães de faro)",
   "dinheiro_valor": null,
@@ -530,10 +596,16 @@
   "presos": "Não informado",
   "dinheiro": "Não informado",
   "confianca": "Média",
-  "novo": "Novo",
+  "novo": "",
   "evento_id": "BR26-084",
   "mes": 3,
-  "data_br": "10/03/2026"
+  "data_br": "10/03/2026",
+  "origem": "Rio de Janeiro/RJ",
+  "origem_uf": "RJ",
+  "origem_pais": "Brasil",
+  "destino": "Fortaleza/CE",
+  "destino_uf": "CE",
+  "destino_pais": "Brasil"
  },
  {
   "id": "BR26-004-1",
@@ -571,7 +643,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "g1.globo.com",
@@ -584,7 +656,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5300108
+  "cod_ibge": 5300108,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-057-1",
@@ -616,17 +694,23 @@
   "arma_detalhe": "arma de fogo (tipo não verificado)",
   "dinheiro_valor": null,
   "presos_qtd": "1",
-  "armas": "Sim — arma de fogo (tipo não verificado)",
+  "armas": "1 arma de fogo (tipo não verificado)",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Não informado",
   "lote": 5,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Baixa",
-  "cod_ibge": 4320107
+  "cod_ibge": 4320107,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-028-1",
@@ -657,18 +741,24 @@
   "observacoes": "BR-153. Também 202 g de crack (fora do painel). Além do preso, um adolescente de 14 anos foi apreendido. Fonte secundária: jornalminuano.com.br.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "1 (+1 adolescente apreendido)",
+  "presos_qtd": "1 (+1 adolescente)",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Tráfico",
   "lote": 2,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 4301602
+  "cod_ibge": 4301602,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-034-1",
@@ -706,7 +796,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 3,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "acritica.net",
@@ -715,7 +805,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "Arcos/MG",
+  "origem_uf": "MG",
+  "origem_pais": "Brasil",
+  "destino": "Santa Cruz de la Sierra (Bolívia)",
+  "destino_uf": "",
+  "destino_pais": "Bolívia"
  },
  {
   "id": "BR26-077-1",
@@ -753,11 +849,17 @@
   "tipo_ocorrencia": "Não informado",
   "lote": 14,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 5211909
+  "cod_ibge": 5211909,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-005-1",
@@ -795,11 +897,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3505401
+  "cod_ibge": 3505401,
+  "origem": "Rio de Janeiro (estado)",
+  "origem_uf": "RJ",
+  "origem_pais": "Brasil",
+  "destino": "São José/SC",
+  "destino_uf": "SC",
+  "destino_pais": "Brasil"
  },
  {
   "id": "BR26-005-2",
@@ -837,11 +945,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3505401
+  "cod_ibge": 3505401,
+  "origem": "Rio de Janeiro (estado)",
+  "origem_uf": "RJ",
+  "origem_pais": "Brasil",
+  "destino": "São José/SC",
+  "destino_uf": "SC",
+  "destino_pais": "Brasil"
  },
  {
   "id": "BR26-060-1",
@@ -879,11 +993,17 @@
   "tipo_ocorrencia": "Não informado",
   "lote": 5,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Baixa",
-  "cod_ibge": null
+  "cod_ibge": null,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-062-1",
@@ -921,11 +1041,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 7,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 4321501
+  "cod_ibge": 4321501,
+  "origem": "Florianópolis/SC",
+  "origem_uf": "SC",
+  "origem_pais": "Brasil",
+  "destino": "Montevidéu (Uruguai)",
+  "destino_uf": "",
+  "destino_pais": "Uruguai"
  },
  {
   "id": "BR26-041-1",
@@ -956,18 +1082,24 @@
   "observacoes": "BR-010. TCO por porte para consumo.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "0 (TCO por porte para consumo)",
+  "presos_qtd": "0",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Porte para consumo",
   "lote": 4,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 2105302
+  "cod_ibge": 2105302,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-006-1",
@@ -1005,7 +1137,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "oglobo.globo.com",
@@ -1014,7 +1146,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3304557
+  "cod_ibge": 3304557,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-006-2",
@@ -1052,7 +1190,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "oglobo.globo.com",
@@ -1061,7 +1199,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3304557
+  "cod_ibge": 3304557,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-029-1",
@@ -1089,21 +1233,27 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "leouve.com.br",
   "fonte_url": "https://leouve.com.br/seguranca/policia/prf-prende-traficante-drogas-municoes-br-116-caxias-do-sul/",
-  "observacoes": "BR-116. Também 1,1 kg de maconha, 351 g de cocaína e 27 lança-perfumes (fora do painel).",
+  "observacoes": "BR-116. Também 1,1 kg de maconha, 351 g de cocaína e 27 lança-perfumes (fora do painel). 15 munições .38, sem arma.",
   "arma_detalhe": "15 munições .38, sem arma",
   "dinheiro_valor": null,
   "presos_qtd": "1",
-  "armas": "Não (15 munições .38, sem arma)",
+  "armas": "Não",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Tráfico",
   "lote": 2,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 4305108
+  "cod_ibge": 4305108,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-029-2",
@@ -1131,21 +1281,27 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "leouve.com.br",
   "fonte_url": "https://leouve.com.br/seguranca/policia/prf-prende-traficante-drogas-municoes-br-116-caxias-do-sul/",
-  "observacoes": "Mesmo evento da linha anterior.",
+  "observacoes": "Mesmo evento da linha anterior. 15 munições .38, sem arma.",
   "arma_detalhe": "15 munições .38, sem arma",
   "dinheiro_valor": null,
   "presos_qtd": "1",
-  "armas": "Não (15 munições .38, sem arma)",
+  "armas": "Não",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Tráfico",
   "lote": 2,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 4305108
+  "cod_ibge": 4305108,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-007-1",
@@ -1159,7 +1315,7 @@
   "uf": "PR",
   "municipio": "Santa Helena",
   "local": "Santa Helena/PR",
-  "modal": "Outro (depósito)",
+  "modal": "Outro",
   "substancia": "Ecstasy/MDMA",
   "descricao": "Comprimidos de ecstasy em depósito",
   "qtd_kg": null,
@@ -1173,7 +1329,7 @@
   "tipo_fonte": "Oficial",
   "fonte_nome": "gov.br/pf",
   "fonte_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/05/pf-e-bpfron-apreendem-mais-de-930-kg-de-maconha-e-436-comprimidos-de-ecastasy",
-  "observacoes": "Também 931 kg de maconha (não sintética, fora do painel).",
+  "observacoes": "Também 931 kg de maconha (não sintética, fora do painel). Local: depósito.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
   "presos_qtd": "Não informado",
@@ -1183,11 +1339,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 4123501
+  "cod_ibge": 4123501,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-054-1",
@@ -1225,11 +1387,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 5,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 1600303
+  "cod_ibge": 1600303,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "qtd_kg": null,
@@ -1248,7 +1416,7 @@
   "arma": "Não informado",
   "dinheiro_txt": "Não informado",
   "armas": "Não informado",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "ano": 2026,
   "orgaos_envolvidos": "PRF",
   "dinheiro_valor": null,
@@ -1268,10 +1436,16 @@
   "presos": "Não",
   "dinheiro": "Não informado",
   "confianca": "Média",
-  "novo": "Novo",
+  "novo": "",
   "evento_id": "BR26-086",
   "mes": 5,
-  "data_br": "28/05/2026"
+  "data_br": "28/05/2026",
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-008-1",
@@ -1309,7 +1483,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "aredacao.com.br",
@@ -1318,7 +1492,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5218003
+  "cod_ibge": 5218003,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-009-1",
@@ -1356,7 +1536,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "diariodaamazonia.com.br",
@@ -1369,7 +1549,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 1100205
+  "cod_ibge": 1100205,
+  "origem": "Rio de Janeiro (estado)",
+  "origem_uf": "RJ",
+  "origem_pais": "Brasil",
+  "destino": "Porto Velho/RO",
+  "destino_uf": "RO",
+  "destino_pais": "Brasil"
  },
  {
   "id": "BR26-010-1",
@@ -1407,11 +1593,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3518800
+  "cod_ibge": 3518800,
+  "origem": "México (voo)",
+  "origem_uf": "",
+  "origem_pais": "México",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-030-1",
@@ -1449,11 +1641,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 2,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 2404853
+  "cod_ibge": 2404853,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-035-1",
@@ -1491,11 +1689,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 3,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "Bolívia",
+  "destino_uf": "",
+  "destino_pais": "Bolívia"
  },
  {
   "id": "BR26-049-1",
@@ -1533,11 +1737,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 5,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 1714203
+  "cod_ibge": 1714203,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-064-1",
@@ -1575,11 +1785,17 @@
   "tipo_ocorrencia": "Não informado",
   "lote": 7,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 2109007
+  "cod_ibge": 2109007,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-065-1",
@@ -1617,11 +1833,17 @@
   "tipo_ocorrencia": "Não informado",
   "lote": 7,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 2105302
+  "cod_ibge": 2105302,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-011-1",
@@ -1659,7 +1881,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "sindireceita.org.br",
@@ -1668,7 +1890,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5300108
+  "cod_ibge": 5300108,
+  "origem": "Panamá (voo)",
+  "origem_uf": "",
+  "origem_pais": "Panamá",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-058-1",
@@ -1706,11 +1934,17 @@
   "tipo_ocorrencia": "Não informado",
   "lote": 5,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Baixa",
-  "cod_ibge": 3304110
+  "cod_ibge": 3304110,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-012-1",
@@ -1748,11 +1982,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3518800
+  "cod_ibge": 3518800,
+  "origem": "Joanesburgo (África do Sul)",
+  "origem_uf": "",
+  "origem_pais": "África do Sul",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-036-1",
@@ -1790,7 +2030,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 3,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "folhams.com.br",
@@ -1803,7 +2043,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-031-1",
@@ -1841,11 +2087,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 2,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 5300108
+  "cod_ibge": 5300108,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-031-2",
@@ -1883,11 +2135,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 2,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 5300108
+  "cod_ibge": 5300108,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-037-1",
@@ -1925,11 +2183,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 3,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-013-1",
@@ -1967,7 +2231,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "aredacao.com.br",
@@ -1976,7 +2240,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5218003
+  "cod_ibge": 5218003,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-042-1",
@@ -2004,17 +2274,17 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "otempo.com.br",
   "fonte_url": "https://www.otempo.com.br/parceiros/webterra/2026/7/21/prf-flagra-caminhoneiro-com-43-comprimidos-de-rebite-e-sem-cumprir-o-descanso-obrigatorio-na-br-251",
-  "observacoes": "BR-251, km 318. TCO; motorista retido para descanso. Fonte secundária: v9vitoriosa.com.br.",
+  "observacoes": "BR-251, km 318. TCO; motorista retido para descanso. Fonte secundária: v9vitoriosa.com.br. TCO por porte para consumo.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "0 (TCO por porte para consumo)",
+  "presos_qtd": "0",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Porte para consumo",
   "lote": 4,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "itatiaia.com.br",
@@ -2023,7 +2293,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3157005
+  "cod_ibge": 3157005,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-051-1",
@@ -2061,11 +2337,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 5,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 3148004
+  "cod_ibge": 3148004,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-043-1",
@@ -2096,18 +2378,24 @@
   "observacoes": "BR-251, km 318. TCO por porte para consumo.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "0 (TCO por porte para consumo)",
+  "presos_qtd": "0",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Porte para consumo",
   "lote": 4,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 3157005
+  "cod_ibge": 3157005,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-050-1",
@@ -2140,16 +2428,22 @@
   "dinheiro_valor": null,
   "presos_qtd": "1",
   "armas": "Não informado",
-  "dinheiro_txt": "Sim (valor não informado)",
+  "dinheiro_txt": "Valor não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Tráfico",
   "lote": 5,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 1100205
+  "cod_ibge": 1100205,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-014-1",
@@ -2187,7 +2481,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "metropoles.com",
@@ -2204,7 +2498,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 1703867
+  "cod_ibge": 1703867,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-015-1",
@@ -2242,7 +2542,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "g1.globo.com",
@@ -2255,7 +2555,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5300108
+  "cod_ibge": 5300108,
+  "origem": "Cancún, México (voo)",
+  "origem_uf": "",
+  "origem_pais": "México",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-016-1",
@@ -2269,7 +2575,7 @@
   "uf": "DF",
   "municipio": "Brasília",
   "local": "Brasília/DF",
-  "modal": "Outro (área urbana)",
+  "modal": "Outro",
   "substancia": "Metanfetamina",
   "descricao": "19 pacotes de metanfetamina",
   "qtd_kg": 19.0,
@@ -2283,7 +2589,7 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "soubrasilia.com",
   "fonte_url": "https://soubrasilia.com/preso-19-kg-metanfetamina-mexico-hotel-setor-hoteleiro-norte-9-agosto-2026/",
-  "observacoes": "Setor Hoteleiro Norte. Ação liderada pela PM/DF com a FICCO/DF; PF participa via FICCO (escopo limítrofe). Não é o mesmo evento do aeroporto (quantidade e local distintos). Corrigido em 25/11: a fonte anterior tratava do caso do aeroporto (BR26-015). ~R$ 6 milhões; droga vinda do México.",
+  "observacoes": "Setor Hoteleiro Norte. Ação liderada pela PM/DF com a FICCO/DF; PF participa via FICCO (escopo limítrofe). Não é o mesmo evento do aeroporto (quantidade e local distintos). Corrigido em 25/11: a fonte anterior tratava do caso do aeroporto (BR26-015). ~R$ 6 milhões; droga vinda do México. Local: área urbana.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
   "presos_qtd": "1",
@@ -2293,11 +2599,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 5300108
+  "cod_ibge": 5300108,
+  "origem": "México",
+  "origem_uf": "",
+  "origem_pais": "México",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-033-1",
@@ -2316,7 +2628,7 @@
   "descricao": "Frascos de cetamina (50 ml cada) em encomenda de transportadora",
   "qtd_kg": null,
   "qtd_unidades": 5,
-  "unidade": "frascos (250 ml)",
+  "unidade": "frascos",
   "quantidade": "5 frascos (250 ml)",
   "presos": "Sim",
   "n_presos": 1,
@@ -2325,7 +2637,7 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "cadaminuto.com.br",
   "fonte_url": "https://www.cadaminuto.com.br/noticia/2026/08/12/operacao-apreende-cetamina-e-remedios-ilegais-para-emagrecimento-e-prende-suspeito-em-maceio",
-  "observacoes": "Ação liderada pela Polícia Civil de AL com apoio da Receita Federal (participação federal de apoio). Também ~25 frascos de peptídeos emagrecedores.",
+  "observacoes": "Ação liderada pela Polícia Civil de AL com apoio da Receita Federal (participação federal de apoio). Também ~25 frascos de peptídeos emagrecedores. Frascos de 250 ml.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
   "presos_qtd": "1",
@@ -2335,11 +2647,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 3,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 2704302
+  "cod_ibge": 2704302,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-017-1",
@@ -2377,7 +2695,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "correiodecorumbapantanal.com.br",
@@ -2398,7 +2716,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "Santa Cruz de la Sierra (Bolívia)",
+  "destino_uf": "",
+  "destino_pais": "Bolívia"
  },
  {
   "id": "BR26-017-2",
@@ -2426,17 +2750,17 @@
   "tipo_fonte": "Oficial",
   "fonte_nome": "gov.br/pf",
   "fonte_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/08/pf-e-receita-federal-apreendem-quase-5-kg-de-drogas-sinteticas-em-corumba-ms",
-  "observacoes": "Mesmo evento do 1º flagrante. Citado só em relatos iniciais da Receita (sem quantidade); aguarda confirmação pericial.",
+  "observacoes": "Mesmo evento do 1º flagrante. Citado só em relatos iniciais da Receita (sem quantidade); aguarda confirmação pericial. 4 presos no total nos dois flagrantes do dia (contados no BR26-017-1).",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "Incluídos no 1º flagrante (4 no total)",
+  "presos_qtd": "Não informado",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "correiodecorumbapantanal.com.br",
@@ -2457,7 +2781,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "Santa Cruz de la Sierra (Bolívia)",
+  "destino_uf": "",
+  "destino_pais": "Bolívia"
  },
  {
   "id": "BR26-018-1",
@@ -2485,17 +2815,17 @@
   "tipo_fonte": "Oficial",
   "fonte_nome": "gov.br/pf",
   "fonte_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/08/pf-e-receita-federal-apreendem-quase-5-kg-de-drogas-sinteticas-em-corumba-ms",
-  "observacoes": "Presos contabilizados no 1º flagrante (4 no total).",
+  "observacoes": "Presos contabilizados no 1º flagrante (4 no total). 4 presos no total nos dois flagrantes do dia (contados no BR26-017-1).",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "Incluídos no 1º flagrante (4 no total)",
+  "presos_qtd": "Não informado",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "pontaporainforma.com.br",
@@ -2504,7 +2834,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-032-1",
@@ -2532,21 +2868,27 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "radioclubedecanoinhas.com.br",
   "fonte_url": "https://radioclubedecanoinhas.com.br/prf-apreende-ecstasy-e-outras-drogas-em-onibus-na-br-116-em-papanduva",
-  "observacoes": "BR-116, km 53. Outros dois passageiros conduzidos por posse para consumo. Também noticiado por rbatv.com.br e jmais.com.br.",
+  "observacoes": "BR-116, km 53. Outros dois passageiros conduzidos por posse para consumo. Também noticiado por rbatv.com.br e jmais.com.br. +2 conduzidos por posse.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "1 (+2 conduzidos por posse)",
+  "presos_qtd": "1",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Tráfico",
   "lote": 2,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 4212205
+  "cod_ibge": 4212205,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-048-1",
@@ -2574,17 +2916,17 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "nabocadanoite.com.br",
   "fonte_url": "https://nabocadanoite.com.br/prf-apreende-anfetaminas-carga-irregular-br-304-assu",
-  "observacoes": "BR-304, km 106. Cartela de 9 comprimidos, 3 já consumidos. Termo por porte para consumo. Fontes secundárias: viacertanatal.com.br, blogdeassis.com.br, diariodorn.com.br.",
+  "observacoes": "BR-304, km 106. Cartela de 9 comprimidos, 3 já consumidos. Termo por porte para consumo. Fontes secundárias: viacertanatal.com.br, blogdeassis.com.br, diariodorn.com.br. TCO por porte para consumo.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "0 (TCO por porte para consumo)",
+  "presos_qtd": "0",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Porte para consumo",
   "lote": 4,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "diariodorn.com.br",
@@ -2597,7 +2939,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 2400208
+  "cod_ibge": 2400208,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-044-1",
@@ -2625,17 +2973,17 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "otempo.com.br",
   "fonte_url": "https://www.otempo.com.br/cidades/2026/8/21/sem-descanso-obrigatorio-caminhoneiro-e-flagrado-sob-efeito-de-drogas-e-com-75-rebites-em-mg",
-  "observacoes": "BR-251. Motorista de 42 anos avançou bloqueio pare-siga e quase atingiu funcionário; confessou uso durante a viagem. TCO por crimes de menor potencial ofensivo (manchetes falam em prisão, mas o desfecho foi TCO).",
+  "observacoes": "BR-251. Motorista de 42 anos avançou bloqueio pare-siga e quase atingiu funcionário; confessou uso durante a viagem. TCO por crimes de menor potencial ofensivo (manchetes falam em prisão, mas o desfecho foi TCO). TCO por porte para consumo.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "0 (TCO por porte para consumo)",
+  "presos_qtd": "0",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Porte para consumo",
   "lote": 4,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "itatiaia.com.br",
@@ -2644,7 +2992,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3143302
+  "cod_ibge": 3143302,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-045-1",
@@ -2682,7 +3036,7 @@
   "tipo_ocorrencia": "Não informado",
   "lote": 4,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "g1.globo.com",
@@ -2691,7 +3045,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3300407
+  "cod_ibge": 3300407,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-052-1",
@@ -2729,7 +3089,7 @@
   "tipo_ocorrencia": "Não informado",
   "lote": 5,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "clubenoticia.com.br",
@@ -2738,7 +3098,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3148004
+  "cod_ibge": 3148004,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "qtd_kg": null,
@@ -2746,7 +3112,7 @@
   "fonte_url": "https://ncnews.com.br/2026/08/27/prf-apreende-37-comprimidos-de-rebite-com-dois-caminhoneiros-na-br-251-em-mg/",
   "tipo_ocorrencia": "Porte para consumo",
   "substancia": "Anfetamina (rebite)",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "em.com.br",
@@ -2785,7 +3151,13 @@
   "novo": "",
   "classe": "Droga sintética",
   "sintetica": "Sim",
-  "dinheiro": "Não informado"
+  "dinheiro": "Não informado",
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-019-1",
@@ -2823,7 +3195,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "correio24horas.com.br",
@@ -2836,7 +3208,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 2927408
+  "cod_ibge": 2927408,
+  "origem": "Rio de Janeiro (estado)",
+  "origem_uf": "RJ",
+  "origem_pais": "Brasil",
+  "destino": "Salvador/BA",
+  "destino_uf": "BA",
+  "destino_pais": "Brasil"
  },
  {
   "id": "BR26-047-1",
@@ -2874,7 +3252,7 @@
   "tipo_ocorrencia": "Não informado",
   "lote": 4,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "gazetadigital.com.br",
@@ -2883,7 +3261,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5101803
+  "cod_ibge": 5101803,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-020-1",
@@ -2921,7 +3305,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "diarionline.com.br",
@@ -2934,7 +3318,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-021-1",
@@ -2972,7 +3362,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "otempobetim.com.br",
@@ -2985,7 +3375,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3106705
+  "cod_ibge": 3106705,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-021-2",
@@ -3004,7 +3400,7 @@
   "descricao": "Invólucro de metanfetamina cristal",
   "qtd_kg": null,
   "qtd_unidades": 1,
-  "unidade": "invólucro",
+  "unidade": "invólucros",
   "quantidade": "1 invólucro",
   "presos": "Sim",
   "n_presos": 1,
@@ -3023,7 +3419,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "otempobetim.com.br",
@@ -3036,7 +3432,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3106705
+  "cod_ibge": 3106705,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-022-1",
@@ -3074,7 +3476,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "diarionline.com.br",
@@ -3083,7 +3485,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-061-1",
@@ -3121,11 +3529,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 6,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3304557
+  "cod_ibge": 3304557,
+  "origem": "Alemanha",
+  "origem_uf": "",
+  "origem_pais": "Alemanha",
+  "destino": "Santa Maria/RS",
+  "destino_uf": "RS",
+  "destino_pais": "Brasil"
  },
  {
   "id": "BR26-046-1",
@@ -3153,17 +3567,17 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "otempo.com.br",
   "fonte_url": "https://www.otempo.com.br/cidades/2026/9/17/caminhoneiro-e-flagrado-com-maconha-e-24-comprimidos-de-rebite-na-br-251-em-mg",
-  "observacoes": "BR-251, km 318. Data aproximada (publicação). Também 50 g de maconha. Termo de comparecimento e liberação. Fontes secundárias: webterra.com.br, g1.",
+  "observacoes": "BR-251, km 318. Data aproximada (publicação). Também 50 g de maconha. Termo de comparecimento e liberação. Fontes secundárias: webterra.com.br, g1. Termo de comparecimento; liberado.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "0 (termo de comparecimento; liberado)",
+  "presos_qtd": "0",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Porte para consumo",
   "lote": 4,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "itatiaia.com.br",
@@ -3172,7 +3586,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3157005
+  "cod_ibge": 3157005,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-023-1",
@@ -3210,7 +3630,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "barbacenamais.com.br",
@@ -3223,7 +3643,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3105608
+  "cod_ibge": 3105608,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-038-1",
@@ -3261,7 +3687,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 3,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "sindireceita.org.br",
@@ -3274,7 +3700,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-024-1",
@@ -3312,7 +3744,7 @@
   "tipo_ocorrencia": "Não informado",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "portalsalvadorfm.com.br",
@@ -3321,7 +3753,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 2929909
+  "cod_ibge": 2929909,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-025-1",
@@ -3359,7 +3797,7 @@
   "tipo_ocorrencia": "Não informado",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "portalsalvadorfm.com.br",
@@ -3368,7 +3806,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 2929909
+  "cod_ibge": 2929909,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-026-1",
@@ -3406,7 +3850,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "radiocacula.com.br",
@@ -3419,7 +3863,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5008305
+  "cod_ibge": 5008305,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-026-2",
@@ -3457,7 +3907,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "radiocacula.com.br",
@@ -3470,7 +3920,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5008305
+  "cod_ibge": 5008305,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-026-3",
@@ -3489,7 +3945,7 @@
   "descricao": "Recipiente com líquido apontado como possível LSD",
   "qtd_kg": null,
   "qtd_unidades": 1,
-  "unidade": "recipiente",
+  "unidade": "recipientes",
   "quantidade": "1 recipiente",
   "presos": "Sim",
   "n_presos": 1,
@@ -3508,7 +3964,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "radiocacula.com.br",
@@ -3521,7 +3977,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5008305
+  "cod_ibge": 5008305,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-040-1",
@@ -3549,21 +4011,27 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "oimparcial.com.br",
   "fonte_url": "https://oimparcial.com.br/noticias/2026/10/prf-apreende-unidades-de-anfetaminas-com-caminhoneiros-durante-fiscalizacao-na-br-010-em-imperatriz-ma/",
-  "observacoes": "BR-010, km 260. Duas ocorrências no mesmo dia; TCO para os condutores.",
+  "observacoes": "BR-010, km 260. Duas ocorrências no mesmo dia; TCO para os condutores. TCO por porte para consumo.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "0 (TCO por porte para consumo)",
+  "presos_qtd": "0",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Porte para consumo",
   "lote": 4,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 2105302
+  "cod_ibge": 2105302,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-027-1",
@@ -3601,11 +4069,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 1,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 4108304
+  "cod_ibge": 4108304,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-066-1",
@@ -3643,7 +4117,7 @@
   "tipo_ocorrencia": "Não informado",
   "lote": 8,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "maismaranhao.com.br",
@@ -3652,7 +4126,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 2109007
+  "cod_ibge": 2109007,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-067-1",
@@ -3690,7 +4170,7 @@
   "tipo_ocorrencia": "Não informado",
   "lote": 8,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "maismaranhao.com.br",
@@ -3699,7 +4179,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 2105302
+  "cod_ibge": 2105302,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-039-1",
@@ -3737,7 +4223,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 3,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "midiamax.com.br",
@@ -3758,7 +4244,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-063-1",
@@ -3786,21 +4278,27 @@
   "tipo_fonte": "Imprensa",
   "fonte_nome": "portalozk.com",
   "fonte_url": "https://www.portalozk.com/vaf/noticias/policia/prf-apreende-600-frascos-de-lanca-perfume-e-comprimidos-semelhantes-a-ecstasy-na-br-101/50248/",
-  "observacoes": "BR-101, km 206. ~200 g. Também 600 frascos de lança-perfume (fora do painel). Três ocupantes (1 homem de 18 anos e 2 adolescentes) conduzidos à 121ª DP; prisão não informada.",
+  "observacoes": "BR-101, km 206. ~200 g. Também 600 frascos de lança-perfume (fora do painel). Três ocupantes (1 homem de 18 anos e 2 adolescentes) conduzidos à 121ª DP; prisão não informada. 3 conduzidos, 2 adolescentes.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "Não informado (3 conduzidos, 2 adolescentes)",
+  "presos_qtd": "Não informado",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Tráfico",
   "lote": 7,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 3301306
+  "cod_ibge": 3301306,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-068-1",
@@ -3838,7 +4336,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 8,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "diariodonordeste.verdesmares.com.br",
@@ -3851,7 +4349,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 2304400
+  "cod_ibge": 2304400,
+  "origem": "Rio de Janeiro (estado)",
+  "origem_uf": "RJ",
+  "origem_pais": "Brasil",
+  "destino": "Fortaleza/CE",
+  "destino_uf": "CE",
+  "destino_pais": "Brasil"
  },
  {
   "id": "BR26-068-2",
@@ -3889,7 +4393,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 8,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "diariodonordeste.verdesmares.com.br",
@@ -3902,7 +4406,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 2304400
+  "cod_ibge": 2304400,
+  "origem": "Rio de Janeiro (estado)",
+  "origem_uf": "RJ",
+  "origem_pais": "Brasil",
+  "destino": "Fortaleza/CE",
+  "destino_uf": "CE",
+  "destino_pais": "Brasil"
  },
  {
   "id": "BR26-069-1",
@@ -3940,11 +4450,17 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 9,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "sintetica": "Sim",
   "confianca": "Média",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "evento_id": "BR26-070",
@@ -3963,7 +4479,7 @@
   "qtd_kg": null,
   "presos": "Não informado",
   "n_presos": null,
-  "presos_qtd": "Não informado (encaminhado à PF; responderá por tráfico)",
+  "presos_qtd": "Não informado",
   "arma": "Não informado",
   "arma_detalhe": null,
   "armas": "Não informado",
@@ -3998,12 +4514,18 @@
   "qtd_unidades": 453,
   "unidade": "comprimidos",
   "quantidade": "453 comprimidos",
-  "observacoes": "BR-282. Motorista de 24 anos (PR) desviou para um posto ao ver a viatura; disse estar perto do destino da entrega. Também 10 kg de skunk e 2,24 kg de haxixe (fora do painel). Encaminhado à PF, onde responderá por tráfico; a nota não usa o termo prisão.",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "observacoes": "BR-282. Motorista de 24 anos (PR) desviou para um posto ao ver a viatura; disse estar perto do destino da entrega. Também 10 kg de skunk e 2,24 kg de haxixe (fora do painel). Encaminhado à PF, onde responderá por tráfico; a nota não usa o termo prisão. Encaminhado à PF; responderá por tráfico.",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "novo": "",
   "lote": 10,
   "confianca": "Alta",
-  "cod_ibge": 4204202
+  "cod_ibge": 4204202,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "evento_id": "BR26-070",
@@ -4022,7 +4544,7 @@
   "qtd_kg": null,
   "presos": "Não informado",
   "n_presos": null,
-  "presos_qtd": "Não informado (encaminhado à PF; responderá por tráfico)",
+  "presos_qtd": "Não informado",
   "arma": "Não informado",
   "arma_detalhe": null,
   "armas": "Não informado",
@@ -4057,12 +4579,18 @@
   "qtd_unidades": 77,
   "unidade": "micropontos",
   "quantidade": "77 micropontos",
-  "observacoes": "Mesmo evento da linha anterior.",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "observacoes": "Mesmo evento da linha anterior. Encaminhado à PF; responderá por tráfico.",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "novo": "",
   "lote": 10,
   "confianca": "Alta",
-  "cod_ibge": 4204202
+  "cod_ibge": 4204202,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-071-1",
@@ -4090,17 +4618,17 @@
   "tipo_fonte": "Oficial",
   "fonte_nome": "gov.br/prf",
   "fonte_url": "https://www.gov.br/prf/pt-br/noticias/estaduais/sergipe/prf-apreende-mais-de-30-kg-de-maconha-e-mil-comprimidos-de-ecstasy-apos-acompanhamento-tatico-na-br-101-em-sergipe",
-  "observacoes": "BR-101. Ação após análise de risco da inteligência; fuga de ~38 km a até 180 km/h, terminada em colisão com poste no perímetro urbano. Também ~33,6 kg de maconha e derivados (fora do painel). Registrado como tráfico.",
+  "observacoes": "BR-101. Ação após análise de risco da inteligência; fuga de ~38 km a até 180 km/h, terminada em colisão com poste no perímetro urbano. Também ~33,6 kg de maconha e derivados (fora do painel). Registrado como tráfico. Ocupantes fugiram a pé e não foram localizados. Suspeitos apontaram objetos semelhantes a armas de fogo; nada apreendido.",
   "arma_detalhe": "suspeitos apontaram objetos semelhantes a armas de fogo; nada apreendido",
   "dinheiro_valor": null,
-  "presos_qtd": "0 (ocupantes fugiram a pé e não foram localizados)",
-  "armas": "Não (suspeitos apontaram objetos semelhantes a armas de fogo; nada apreendido)",
+  "presos_qtd": "0",
+  "armas": "Não",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Tráfico",
   "lote": 11,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "g1.globo.com",
@@ -4149,7 +4677,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 2801702
+  "cod_ibge": 2801702,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-072-1",
@@ -4187,16 +4721,26 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 11,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "bra1.com.br",
     "url": "https://www.bra1.com.br/policia/id-722327/receita_federal_apreende_quase_2_kg_de_ecstasy_e_skunk_escondidos_em_capacetes_no_rio"
+   },
+   {
+    "nome": "acessa.com",
+    "url": "https://www.acessa.com/noticias/2026/11/343815-rio-receita-apreende-entorpecentes-em-galpao-de-transportadora.html"
    }
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3304557
+  "cod_ibge": 3304557,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-072-2",
@@ -4234,16 +4778,26 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 11,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "bra1.com.br",
     "url": "https://www.bra1.com.br/policia/id-722327/receita_federal_apreende_quase_2_kg_de_ecstasy_e_skunk_escondidos_em_capacetes_no_rio"
+   },
+   {
+    "nome": "acessa.com",
+    "url": "https://www.acessa.com/noticias/2026/11/343815-rio-receita-apreende-entorpecentes-em-galpao-de-transportadora.html"
    }
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3304557
+  "cod_ibge": 3304557,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "qtd_kg": 0.06,
@@ -4251,7 +4805,7 @@
   "fonte_url": "https://emtemponoticias.com.br/noticias/policia/receita-federal-apreende-r-240-mil-em-mercadorias-e-drogas-em-alagoas-na-primeira-semana-de-operacao/",
   "tipo_ocorrencia": "Não informado",
   "substancia": "Metanfetamina",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "jaenoticia.com.br",
@@ -4290,7 +4844,13 @@
   "novo": "",
   "classe": "Droga sintética",
   "sintetica": "Sim",
-  "dinheiro": "Não informado"
+  "dinheiro": "Não informado",
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-073-1",
@@ -4328,7 +4888,7 @@
   "tipo_ocorrencia": "Tráfico",
   "lote": 12,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "gov.br/pf",
@@ -4353,7 +4913,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 5003207
+  "cod_ibge": 5003207,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "Bolívia",
+  "destino_uf": "",
+  "destino_pais": "Bolívia"
  },
  {
   "qtd_kg": 2.5,
@@ -4361,7 +4927,7 @@
   "fonte_url": "https://www.michelteixeira.com.br/receita-federal-retem-entorpecentes-avaliados-em-r-800-mil-durante-operacoes-em-santa-catarina/",
   "tipo_ocorrencia": "Tráfico",
   "substancia": "Ecstasy/MDMA",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "qtd_unidades": null,
   "dinheiro_txt": "Não informado",
@@ -4395,7 +4961,13 @@
   "novo": "",
   "classe": "Droga sintética",
   "sintetica": "Sim",
-  "dinheiro": "Não informado"
+  "dinheiro": "Não informado",
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "Balneário Camboriú/SC",
+  "destino_uf": "SC",
+  "destino_pais": "Brasil"
  },
  {
   "id": "BR26-075-1",
@@ -4426,14 +4998,14 @@
   "observacoes": "BR-040 (Washington Luís), praça de pedágio; ônibus com destino a Belo Horizonte. Também 5 kg de cocaína e 448 frascos (36 L) de lança-perfume (fora do painel).",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "1 (+1 adolescente apreendida)",
+  "presos_qtd": "1 (+1 adolescente)",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Tráfico",
   "lote": 12,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "noticias.r7.com",
@@ -4442,7 +5014,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 3301702
+  "cod_ibge": 3301702,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "Belo Horizonte/MG",
+  "destino_uf": "MG",
+  "destino_pais": "Brasil"
  },
  {
   "qtd_kg": null,
@@ -4450,12 +5028,12 @@
   "fonte_url": "https://diariodecaratinga.com.br/policia/prf-prende-tres-homens-e-apreende-grande-quantidade-de-drogas-na-br-116-em-caratinga/",
   "tipo_ocorrencia": "Tráfico",
   "substancia": "Ecstasy/MDMA",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [],
   "qtd_unidades": 1,
   "dinheiro_txt": "Não informado",
   "evento_id": "BR26-082",
-  "unidade": "porção",
+  "unidade": "porções",
   "id": "BR26-082-1",
   "lote": 15,
   "fonte_nome": "diariodecaratinga.com.br",
@@ -4484,7 +5062,13 @@
   "novo": "",
   "classe": "Droga sintética",
   "sintetica": "Sim",
-  "dinheiro": "Não informado"
+  "dinheiro": "Não informado",
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "id": "BR26-076-1",
@@ -4515,14 +5099,14 @@
   "observacoes": "Caminhão denunciado como furtado, localizado perto de Orocó; motorista detido após colidir com outro veículo. Dois adolescentes que estavam no caminhão foram levados à delegacia de Santa Maria da Boa Vista. Rodovia não informada.",
   "arma_detalhe": null,
   "dinheiro_valor": null,
-  "presos_qtd": "1 (+2 adolescentes conduzidos)",
+  "presos_qtd": "1 (+2 adolescentes)",
   "armas": "Não informado",
   "dinheiro_txt": "Não informado",
   "classe": "Droga sintética",
   "tipo_ocorrencia": "Tráfico",
   "lote": 13,
   "novo": "",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "tvguararapes.com.br",
@@ -4535,7 +5119,13 @@
   ],
   "sintetica": "Sim",
   "confianca": "Alta",
-  "cod_ibge": 2612604
+  "cod_ibge": 2612604,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  },
  {
   "qtd_kg": null,
@@ -4543,7 +5133,7 @@
   "fonte_url": "https://www.gov.br/prf/pt-br/noticias/estaduais/pernambuco/prf-apreende-798-comprimidos-de-rebite-apos-motorista-tentar-fugir-de-fiscalizacao-na-br-232-em-salgueiro",
   "tipo_ocorrencia": "Tráfico",
   "substancia": "Anfetamina (rebite)",
-  "atualizado_em": "2026-11-25T21:44:00-03:00",
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
   "fontes_extra": [
    {
     "nome": "g1.globo.com",
@@ -4556,6 +5146,10 @@
    {
     "nome": "cbnrecife.com",
     "url": "https://www.cbnrecife.com/2026/11/23/prf-prende-motorista-e-apreende-quase-800-comprimidos-de-rebite-na-br-232-em-salgueiro/"
+   },
+   {
+    "nome": "blognossavoz.com.br",
+    "url": "https://www.blognossavoz.com.br/news/78453"
    }
   ],
   "qtd_unidades": 798,
@@ -4590,6 +5184,271 @@
   "novo": "",
   "classe": "Droga sintética",
   "sintetica": "Sim",
-  "dinheiro": "Não informado"
+  "dinheiro": "Não informado",
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
+ },
+ {
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
+  "local": "Rio de Janeiro/RJ",
+  "dinheiro": "Não informado",
+  "origem_uf": "RJ",
+  "evento_id": "BR26-088",
+  "instituicao": "Receita Federal",
+  "observacoes": "Centro de distribuição dos Correios; 25 encomendas (~R$ 800 mil) escondidas em copos térmicos, caixas de boia infantil, frascos e espuma expansiva. Também 12,59 kg de maconha e 62 kg de lança-perfume (fora do painel). Prisão não informada. Distinto da apreensão na Pavuna de 06/11 (BR26-072).",
+  "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/receita-federal-no-rio-apreende-encomendas-com-drogas-nos-correios",
+  "modal": "Remessa postal",
+  "uf": "RJ",
+  "data": "2026-11-26",
+  "data_br": "26/11/2026",
+  "tipo_ocorrencia": "Tráfico",
+  "substancia": "Ecstasy/MDMA",
+  "tipo_fonte": "Imprensa",
+  "destino_pais": "Brasil",
+  "cod_ibge": 3304557,
+  "qtd_unidades": 11700,
+  "unidade": "comprimidos",
+  "quantidade": "≈ 11.700 comprimidos (5,85 kg)",
+  "classe": "Droga sintética",
+  "presos_qtd": "Não informado",
+  "armas": "Não informado",
+  "fonte_nome": "agenciabrasil.ebc.com.br",
+  "origem_pais": "Brasil",
+  "n_presos": null,
+  "orgaos_envolvidos": "Receita Federal (cão de faro Abby)",
+  "qtd_kg": 5.85,
+  "origem": "Rio de Janeiro/RJ",
+  "id": "BR26-088-1",
+  "destino_uf": "SE",
+  "sintetica": "Sim",
+  "novo": "Novo",
+  "destino": "Aracaju e Nossa Senhora do Socorro (SE), MG, SP, DF e MS",
+  "arma_detalhe": null,
+  "presos": "Não informado",
+  "lote": 17,
+  "fontes_extra": [
+   {
+    "nome": "osaogoncalo.com.br",
+    "url": "https://www.osaogoncalo.com.br/seguranca-publica/180618/receita-federal-apreende-encomendas-com-drogas-avaliadas-em-r-800-mil-nos-correios"
+   },
+   {
+    "nome": "95fmoficial.com.br",
+    "url": "https://www.95fmoficial.com.br/noticia/receita-federal-no-rio-apreende-25-encomendas-de-drogas-avaliadas-em-r-800-mil"
+   },
+   {
+    "nome": "j3news.com",
+    "url": "https://j3news.com/2026/11/27/receita-federal-intercepta-25-encomendas-com-drogas-em-centro-dos-correios-no-rio/"
+   },
+   {
+    "nome": "diariodovale.com.br",
+    "url": "https://diariodovale.com.br/policia/rf-apreende-drogas-avaliadas-em-r-800-mil-em-encomendas-nos-correios/"
+   },
+   {
+    "nome": "vitorianews.com.br",
+    "url": "https://vitorianews.com.br/receita-federal-apreende-25-encomendas-com-drogas-nos-correios-do-rio"
+   },
+   {
+    "nome": "metronews.com.br",
+    "url": "https://metronews.com.br/receita-federal-apreende-drogas-em-encomendas-nos-correios-do-rio-de-janeiro/"
+   }
+  ],
+  "dinheiro_valor": null,
+  "arma": "Não informado",
+  "mes": 11,
+  "municipio": "Rio de Janeiro",
+  "dinheiro_txt": "Não informado",
+  "confianca": "Alta",
+  "descricao": "Comprimidos de ecstasy em 8 encomendas",
+  "ano": 2026
+ },
+ {
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
+  "local": "Rio de Janeiro/RJ",
+  "dinheiro": "Não informado",
+  "origem_uf": "RJ",
+  "evento_id": "BR26-088",
+  "instituicao": "Receita Federal",
+  "observacoes": "Centro de distribuição dos Correios; 25 encomendas (~R$ 800 mil) escondidas em copos térmicos, caixas de boia infantil, frascos e espuma expansiva. Também 12,59 kg de maconha e 62 kg de lança-perfume (fora do painel). Prisão não informada. Distinto da apreensão na Pavuna de 06/11 (BR26-072).",
+  "fonte_url": "https://agenciabrasil.ebc.com.br/geral/noticia/2026-11/receita-federal-no-rio-apreende-encomendas-com-drogas-nos-correios",
+  "modal": "Remessa postal",
+  "uf": "RJ",
+  "data": "2026-11-26",
+  "data_br": "26/11/2026",
+  "tipo_ocorrencia": "Tráfico",
+  "substancia": "Ecstasy/MDMA",
+  "tipo_fonte": "Imprensa",
+  "destino_pais": "Brasil",
+  "cod_ibge": 3304557,
+  "qtd_unidades": null,
+  "unidade": null,
+  "quantidade": "0,18 kg",
+  "classe": "Droga sintética",
+  "presos_qtd": "Não informado",
+  "armas": "Não informado",
+  "fonte_nome": "agenciabrasil.ebc.com.br",
+  "origem_pais": "Brasil",
+  "n_presos": null,
+  "orgaos_envolvidos": "Receita Federal (cão de faro Abby)",
+  "qtd_kg": 0.18,
+  "origem": "Rio de Janeiro/RJ",
+  "id": "BR26-088-2",
+  "destino_uf": "SE",
+  "sintetica": "Sim",
+  "novo": "Novo",
+  "destino": "Aracaju e Nossa Senhora do Socorro (SE), MG, SP, DF e MS",
+  "arma_detalhe": null,
+  "presos": "Não informado",
+  "lote": 17,
+  "fontes_extra": [
+   {
+    "nome": "osaogoncalo.com.br",
+    "url": "https://www.osaogoncalo.com.br/seguranca-publica/180618/receita-federal-apreende-encomendas-com-drogas-avaliadas-em-r-800-mil-nos-correios"
+   },
+   {
+    "nome": "95fmoficial.com.br",
+    "url": "https://www.95fmoficial.com.br/noticia/receita-federal-no-rio-apreende-25-encomendas-de-drogas-avaliadas-em-r-800-mil"
+   },
+   {
+    "nome": "j3news.com",
+    "url": "https://j3news.com/2026/11/27/receita-federal-intercepta-25-encomendas-com-drogas-em-centro-dos-correios-no-rio/"
+   },
+   {
+    "nome": "diariodovale.com.br",
+    "url": "https://diariodovale.com.br/policia/rf-apreende-drogas-avaliadas-em-r-800-mil-em-encomendas-nos-correios/"
+   },
+   {
+    "nome": "vitorianews.com.br",
+    "url": "https://vitorianews.com.br/receita-federal-apreende-25-encomendas-com-drogas-nos-correios-do-rio"
+   },
+   {
+    "nome": "metronews.com.br",
+    "url": "https://metronews.com.br/receita-federal-apreende-drogas-em-encomendas-nos-correios-do-rio-de-janeiro/"
+   }
+  ],
+  "dinheiro_valor": null,
+  "arma": "Não informado",
+  "mes": 11,
+  "municipio": "Rio de Janeiro",
+  "dinheiro_txt": "Não informado",
+  "confianca": "Alta",
+  "descricao": "MDMA em 3 encomendas",
+  "ano": 2026
+ },
+ {
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
+  "local": "Porto Alegre/RS",
+  "dinheiro": "Não informado",
+  "origem_uf": "",
+  "evento_id": "BR26-089",
+  "instituicao": "Receita Federal",
+  "observacoes": "Conferir: registrado só pelo título (página não abriu). Transportadora na Região Metropolitana de Porto Alegre (município exato não informado); data = publicação. Também maconha (fora do painel).",
+  "fonte_url": "https://blogdojuares.com.br/noticia/104310/receita-federal-apreende-mil-comprimidos-de-ecstasy-e-maconha-em-transportadora-na-regiao-metropolitana-de-porto-alegre.html",
+  "modal": "Remessa postal",
+  "uf": "RS",
+  "data": "2026-11-27",
+  "data_br": "27/11/2026",
+  "tipo_ocorrencia": "Tráfico",
+  "substancia": "Ecstasy/MDMA",
+  "tipo_fonte": "Imprensa",
+  "destino_pais": "",
+  "cod_ibge": null,
+  "qtd_unidades": 1000,
+  "unidade": "comprimidos",
+  "quantidade": "1.000 comprimidos",
+  "classe": "Droga sintética",
+  "presos_qtd": "Não informado",
+  "armas": "Não informado",
+  "fonte_nome": "blogdojuares.com.br",
+  "origem_pais": "",
+  "n_presos": null,
+  "orgaos_envolvidos": "Receita Federal",
+  "qtd_kg": null,
+  "origem": "",
+  "id": "BR26-089-1",
+  "destino_uf": "",
+  "sintetica": "Sim",
+  "novo": "Novo",
+  "destino": "",
+  "arma_detalhe": null,
+  "presos": "Não informado",
+  "lote": 17,
+  "fontes_extra": [],
+  "dinheiro_valor": null,
+  "arma": "Não informado",
+  "mes": 11,
+  "municipio": "Porto Alegre",
+  "dinheiro_txt": "Não informado",
+  "confianca": "Baixa",
+  "descricao": "Comprimidos de ecstasy em encomenda numa transportadora",
+  "ano": 2026
+ },
+ {
+  "atualizado_em": "2026-12-02T17:14:00-03:00",
+  "local": "Petrolina/PE",
+  "dinheiro": "Não informado",
+  "origem_uf": "RJ",
+  "evento_id": "BR26-087",
+  "instituicao": "Polícia Rodoviária Federal",
+  "observacoes": "BR-407, noite de domingo. Uma das maiores apreensões de rebite do país. Ônibus interestadual Rio de Janeiro → Ceará; caixa em compartimento de acesso exclusivo. Presos: dois motoristas e um passageiro. Também 10,1 kg de maconha (fora do painel) e 1 munição de fuzil 7,62 mm, sem arma.",
+  "fonte_url": "https://www.gov.br/prf/pt-br/noticias/estaduais/pernambuco/2026/novembro/prf-e-pm-realizam-uma-das-maiores-apreensoes-de-rebite-do-pais-na-br-407-em-petrolina-pe",
+  "modal": "Rodovia",
+  "uf": "PE",
+  "data": "2026-11-29",
+  "data_br": "29/11/2026",
+  "tipo_ocorrencia": "Tráfico",
+  "substancia": "Anfetamina (rebite)",
+  "tipo_fonte": "Oficial",
+  "destino_pais": "Brasil",
+  "cod_ibge": null,
+  "qtd_unidades": 300000,
+  "unidade": "comprimidos",
+  "quantidade": "300.000 comprimidos",
+  "classe": "Droga sintética",
+  "presos_qtd": "3",
+  "armas": "Não",
+  "fonte_nome": "gov.br/prf",
+  "origem_pais": "Brasil",
+  "n_presos": 3,
+  "orgaos_envolvidos": "PRF + PM de Pernambuco + PM do Piauí",
+  "qtd_kg": null,
+  "origem": "Rio de Janeiro (estado)",
+  "id": "BR26-087-1",
+  "destino_uf": "CE",
+  "sintetica": "Sim",
+  "novo": "Novo",
+  "destino": "Ceará",
+  "arma_detalhe": null,
+  "presos": "Sim",
+  "lote": 17,
+  "fontes_extra": [
+   {
+    "nome": "diariodepernambuco.com.br",
+    "url": "https://www.diariodepernambuco.com.br/pernambuco/2026/11/11730287-mais-de-300-mil-comprimidos-de-rebite-sao-apreendidos-dentro-de-onibus-em-petrolina.html"
+   },
+   {
+    "nome": "carlosbritto.com",
+    "url": "https://www.carlosbritto.com/em-petrolina-prf-e-pmpe-realizam-uma-das-maiores-apreensoes-de-rebite-no-pais/"
+   },
+   {
+    "nome": "interiordabahia.com.br",
+    "url": "https://interiordabahia.com.br/2026/11/30/prf-pmpe-e-pmpi-realizam-em-petrolina-uma-das-maiores-apreensoes-de-rebite-no-pais/"
+   },
+   {
+    "nome": "chicosabetudo.com.br",
+    "url": "https://www.chicosabetudo.com.br/policia/petrolina-operacao-apreende-300-mil-comprimidos-de-rebite-e-drogas-em-onibus-interestadual-1126"
+   }
+  ],
+  "dinheiro_valor": null,
+  "arma": "Não",
+  "mes": 11,
+  "municipio": "Petrolina",
+  "dinheiro_txt": "Não informado",
+  "confianca": "Alta",
+  "descricao": "Comprimidos de rebite em caixa no compartimento do ônibus",
+  "ano": 2026
  }
 ]
