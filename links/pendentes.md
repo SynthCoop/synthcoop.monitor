@@ -1,4 +1,4 @@
-# Notícias candidatas — 6 casos, 20 links (atualizado em 03/12/2026 12:42)
+# Notícias candidatas — 6 casos, 20 links (atualizado em 04/12/2026 19:05)
 
 Cole este conteúdo no chat do Claude e peça: “extraia as apreensões destes casos e atualize o painel”.
 Notícias sobre casos que já estão no painel foram descartadas automaticamente.
@@ -52,9 +52,12 @@ _Título genérico: a substância aparece só no corpo da notícia (trecho abaix
 - [Imprensa · busca complementar] diariodovale.com.br: https://diariodovale.com.br/policia/rf-apreende-drogas-avaliadas-em-r-800-mil-em-encomendas-nos-correios/
 
 ---
-# Fontes extras para casos já no painel (1 links)
+# Fontes extras para casos já no painel (2 links)
 
 Acrescentar como fontes adicionais (com link) dos casos indicados.
 
 ## BR26-083
 - https://www.blognossavoz.com.br: https://www.blognossavoz.com.br/news/78453  (PRF apreende 798 comprimidos de rebite após motorista tentar fugir de fiscalização na BR-232 em Salgueiro)
+
+## BR26-087
+- https://interiordabahia.com.br: https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWtnanYwQ09ha2RVeXhCaS1tcXdGTDFsSktReGFKSU5vU2pudHNMNXRqUzFHLWVwUDVIVllsT2tpckxmTWpzUVVlMDlLOWRmaTVSMjJjSVR5ZHZpY1NuRTlXd3FQQnpVenJnbnZ0NExlNy02bGxRSjlOeC1aYzNza2RwRFMwX0FkeDgwakgyVS02ZXhMSVQyQjlveTVrQ1FraDBMYWhIeTRUcGozMXpoejJ2SWNFNjAtZFpLSDdlQXlnR28?oc=5  (PRF, PMPE e PMPI realizam em Petrolina uma das maiores apreensões de rebite no país)

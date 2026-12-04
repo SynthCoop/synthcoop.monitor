@@ -344,5 +344,23 @@
   "titulo_generico": false,
   "descoberto_em": "2026-11-30",
   "evento_base": "BR26-083"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWtnanYwQ09ha2RVeXhCaS1tcXdGTDFsSktReGFKSU5vU2pudHNMNXRqUzFHLWVwUDVIVllsT2tpckxmTWpzUVVlMDlLOWRmaTVSMjJjSVR5ZHZpY1NuRTlXd3FQQnpVenJnbnZ0NExlNy02bGxRSjlOeC1aYzNza2RwRFMwX0FkeDgwakgyVS02ZXhMSVQyQjlveTVrQ1FraDBMYWhIeTRUcGozMXpoejJ2SWNFNjAtZFpLSDdlQXlnR28?oc=5",
+  "url_original": "https://news.google.com/rss/articles/CBMiwwFBVV95cUxQeWtnanYwQ09ha2RVeXhCaS1tcXdGTDFsSktReGFKSU5vU2pudHNMNXRqUzFHLWVwUDVIVllsT2tpckxmTWpzUVVlMDlLOWRmaTVSMjJjSVR5ZHZpY1NuRTlXd3FQQnpVenJnbnZ0NExlNy02bGxRSjlOeC1aYzNza2RwRFMwX0FkeDgwakgyVS02ZXhMSVQyQjlveTVrQ1FraDBMYWhIeTRUcGozMXpoejJ2SWNFNjAtZFpLSDdlQXlnR28?oc=5",
+  "titulo": "PRF, PMPE e PMPI realizam em Petrolina uma das maiores apreensões de rebite no país",
+  "data_pub": "2026-12-01",
+  "fonte": "https://interiordabahia.com.br",
+  "tipo": "Imprensa",
+  "substancias": [
+   "Anfetamina (rebite)"
+  ],
+  "trecho": "",
+  "alerta_ice": false,
+  "data_fato": "",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "descoberto_em": "2026-12-04",
+  "evento_base": "BR26-087"
  }
 ]
