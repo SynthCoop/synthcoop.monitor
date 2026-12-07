@@ -1,1 +1,20 @@
-[]
+[
+ {
+  "url": "https://www.gov.br/mj/pt-br/assuntos/noticias/prf-apreende-cerca-de-430-toneladas-de-drogas-e-detem-14-4-mil-pessoas-em-operacoes-em-rodovias-federais",
+  "url_original": "https://news.google.com/rss/articles/CBMi5AFBVV95cUxQYVNqVnNjVm81dDRtbG5MQ0VvUklsR3ozT2NmZlBzV2lVU3duMGd1N3R1anZ2aVprNGFzMnZzUVZRWnI1ci1kajdLTEluN0pibUdwSDJuX1M0blBQajJfcVVYVEI4dWFCaW15Y3dTck51QlcyVFBOSHlqRWw1cnpBc1JhbzRiay1pcms4dWxLQTAzRU92RXU3SmhRSFlFWE5pYWdlZDNTbVdWRGNNaGZnT0h2dUxzM3lYc2R3M3RDYWZ1dTRPWWYtNEM5WEhhMWJBUktkRkpndGhwNTNwWmNHMjBLNzU?oc=5",
+  "titulo": "PRF apreende cerca de 430 toneladas de drogas e detém 14,4 mil pessoas em operações em rodovias federais",
+  "data_pub": "2026-12-07",
+  "fonte": "gov.br",
+  "tipo": "Oficial",
+  "substancias": [
+   "Anfetamina (rebite)",
+   "Outras sintéticas"
+  ],
+  "trecho": "ulação. A maconha lidera o volume de apreensões, com 376,78 toneladas retiradas de circulação. Também foram apreendidas 26,05 toneladas de cocaína, 25,12 toneladas de skunk, 1,9 tonelada de haxixe e 701,54 kg de crack. No enfrentamento ao tráfico de drogas sintéticas, a PRF apreendeu ainda 418.985 unidades de anfetaminas. Os números demonstram a dimensão do trabalho de fiscalização e repressão ao transporte de substâncias ilícitas nas rodovias brasileiras. Dinheiro, veículos e outros itens retirados do crime organizado A atuação da PRF também alcançou os recursos financeiros e os meios utiliza",
+  "alerta_ice": false,
+  "data_fato": "",
+  "alerta_data": "",
+  "titulo_generico": true,
+  "descoberto_em": "2026-12-07"
+ }
+]

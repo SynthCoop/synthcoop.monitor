@@ -567,5 +567,61 @@
   "esfera": "Estadual",
   "equipamentos": [],
   "riscos": []
+ },
+ {
+  "url": "https://zapcatalao.com.br/suspeito-de-trafico-e-preso-na-br-050-e-pm-encontra-estrutura-de-refino-de-cocaina-em-uberlandia/",
+  "url_original": "https://news.google.com/rss/articles/CBMiwAFBVV95cUxOSDBmbUlzeS00UU9GeXd4VXZjbGJ3RGF1Ui1XS3E1Ymw2THJXME9FQUpMMktYSUJOR1l1Z1hra3VVMGlLUjVldlVmam92dGRsQlhSYkFoeTdEVzBPMTNUNS1sNnItaXdMLTlPZ2pOQUU1UU55ZkttRmpFc2h1OWFLWlNMQmwtclYwR2l3emV4N1pCRkcwZGd5NUVMTzdCd0d1OWR5SUFURUZxbDVFYl9iRFdjTTZJUU9ucFhWZ2VvV1c?oc=5",
+  "titulo": "Suspeito de tráfico é preso na BR-050, e PM encontra estrutura de refino de cocaína em Uberlândia",
+  "fonte": "zapcatalao.com.br",
+  "tipo": "Imprensa",
+  "data_pub": "2026-12-07",
+  "data_fato": "",
+  "alerta_data": "",
+  "trecho": "ram na apreensão de drogas, produtos químicos e dinheiro. Um homem foi preso em flagrante por suspeita de tráfico de drogas após ser abordado na BR-050. Durante a ação, a Polícia Militar também localizou, na residência dele, em Uberlândia, uma estrutura que, segundo a corporação, era utilizada para refino de cocaína. A abordagem ocorreu após levantamento de informações e acompanhamento da Seção de Inteligência do 53º Batalhão da Polícia Militar. Conforme a PM, o suspeito conduzia um carro e transportava drogas de Uberlândia para abastecer traficantes em Araguari. Durante as buscas no veículo, os policiais encontraram 70 papelotes de substância semelhante à cocaína escondidos no painel. Na sequência, as equipes foram até a casa do motorista, onde localizaram uma grande quantidade de substân",
+  "so_titulo": false,
+  "ja_registrado": null,
+  "substancias": [],
+  "tipo_lab": "Refino de cocaína",
+  "tipos_citados": [
+   "Refino de cocaína"
+  ],
+  "grupo_droga": [
+   "Cocaína/crack"
+  ],
+  "drogas_alvo": [],
+  "escala": "Pequeno",
+  "tipo_local": "Residência",
+  "situacao": "Não informado",
+  "esfera": "Estadual",
+  "equipamentos": [],
+  "riscos": []
+ },
+ {
+  "url": "https://www.alouberlandia.com/policia-prende-suspeito-e-encontra-estrutura-para-refino-de-cocaina-no-bairro-umuarama-em-uberlandia/",
+  "url_original": "https://news.google.com/rss/articles/CBMiywFBVV95cUxPUkg1dFRwU0tzQUdBV1VVOThyS1c5b01GbW1qdUlDaXZDYXpJN3NycUNSU2dfc05YVGZqeEhqVWF4bUs4SmZsSDdLMlNjSGY1UGxJd3NFV1phR3NBVkJGZHQxclk1NzV6SjdHUmswaWtrVFdZdDB2N0YwRjVNR1g4Wk14UFg1clVkU0RBQV9EQ2JWbWdBX0h2LTB1TW92ZXJ6RWhzM29ycFBrdDJDdWc0ZDktUFY3ZUFaT0h1Q2g5ajJBWUxJZnNQTm81cw?oc=5",
+  "titulo": "Polícia prende suspeito e encontra estrutura para refino de cocaína no bairro Umuarama, em Uberlândia",
+  "fonte": "alouberlandia.com",
+  "tipo": "Imprensa",
+  "data_pub": "2026-12-07",
+  "data_fato": "2026-12-07",
+  "alerta_data": "",
+  "trecho": "Investigado, de 58 anos, foi abordado na BR-050 com 70 papelotes de cocaína; na residência dele, foram encontradas drogas, produtos químicos, dinheiro e materiais usados no preparo dos entorpecentes. Wellington Lopes Um suspeito de 58 anos foi preso na manhã desta segunda-feira (7), por volta das 7h, durante uma abordagem na BR-050, em Uberlândia. No carro conduzido por ele, foram encontrados 70 papelotes de substância semelhante à cocaína, escondidos no painel. A ação também levou à localização de uma estrutura utilizada para o refino da droga em uma residência no bairro Umuarama. De acordo c",
+  "so_titulo": false,
+  "ja_registrado": null,
+  "substancias": [],
+  "tipo_lab": "Refino de cocaína",
+  "tipos_citados": [
+   "Refino de cocaína"
+  ],
+  "grupo_droga": [
+   "Cocaína/crack"
+  ],
+  "drogas_alvo": [],
+  "escala": "Pequeno",
+  "tipo_local": "Residência",
+  "situacao": "Não informado",
+  "esfera": "Estadual",
+  "equipamentos": [],
+  "riscos": []
  }
 ]
