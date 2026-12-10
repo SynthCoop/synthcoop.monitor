@@ -129,7 +129,34 @@ DIAS_SEMANA = {"segunda": 0, "terca": 1, "quarta": 2, "quinta": 3, "sexta": 4, "
 MESES_PT = {m: i for i, m in enumerate("janeiro fevereiro marco abril maio junho julho agosto setembro outubro "
                                        "novembro dezembro".split(), 1)}
 RE_ACAO = re.compile(r"apreen|apreend|ret[ée]m|retid|intercept|flagra|prend|pres[oa]s?\b|localiz|encontr|confisc", re.I)
-RE_DESCARTE = re.compile(r"incinera|balan[çc]o anual|palestra|capacita[çc][ãa]o|semin[áa]rio", re.I)
+RE_DESCARTE = re.compile(
+    r"incinera|palestra|capacita[çc][ãa]o|semin[áa]rio"
+    # balanços e estatísticas (não são apreensões e duplicariam casos já contados)
+    r"|balan[çc]o\b|\bem (?:\d+|um|dois|tr[êe]s|quatro|cinco|seis|sete|oito|nove|dez|onze|doze) (?:meses|semanas|anos)\b"
+    r"|\bno (?:ano|semestre|trimestre|primeiro semestre|segundo semestre)\b|desde (?:janeiro|o in[íi]cio do ano)"
+    r"|\bacumulad[oa]s?\b|\b(?:det[ée]m|detidas?) [\d.,]+ mil pessoas|\bestat[íi]stic", re.I)
+# Rebite (anfetamina): só entra com 100 comprimidos ou mais (porte e pequeno tráfico de rebite ficam fora do painel).
+# Para LSD, ecstasy, MDA e MDMA o pequeno tráfico continua entrando.
+MIN_REBITE = 100
+RE_QTD_REBITE = re.compile(r"([\d.]+(?:,\d+)?)\s*(mil\s+)?(?:comprimidos|c[áa]psulas|unidades|p[íi]lulas)", re.I)
+RE_CTX_REBITE = re.compile(r"anfetamin|rebite|nob[ée]sio|femproporex|anfepramona", re.I)
+
+
+def qtd_rebite(texto: str) -> int | None:
+    """Maior nº de comprimidos citado perto de anfetamina/rebite (None se não houver número)."""
+    achados = []
+    for m in RE_QTD_REBITE.finditer(texto or ""):
+        janela = texto[max(0, m.start() - 120): m.end() + 120]
+        if not RE_CTX_REBITE.search(janela):
+            continue
+        try:
+            v = float(m.group(1).replace(".", "").replace(",", "."))
+        except ValueError:
+            continue
+        achados.append(int(v * 1000 if m.group(2) else v))
+    return max(achados) if achados else None
+
+
 RE_ORGAO = re.compile(r"\bPRF\b|rodovi[áa]ria federal|\bPF\b|pol[íi]cia federal|receita federal|\bFICCO\b|alf[âa]ndega|aduan", re.I)
 
 TERMOS_BUSCA = ["ecstasy", "MDMA", "metanfetamina", "anfetamina", "LSD", "cetamina", "GHB",
@@ -462,9 +489,21 @@ SITES_OFICIAIS = {
     "sejusp.ms.gov.br": "Oficial-outro", "segurancapublica.rs.gov.br": "Oficial-outro", "sesp.pr.gov.br": "Oficial-outro",
     "ssp.se.gov.br": "Oficial-outro", "sds.pe.gov.br": "Oficial-outro", "sesed.rn.gov.br": "Oficial-outro",
     "sindifisconacional.org.br": "Imprensa", "fenaprf.org.br": "Imprensa", "fenapef.org.br": "Imprensa",
-    # por último: qualquer página gov.br (cobre PF, PRF, Receita e MJ quando os sites recusam o acesso direto)
+    # por último: gov.br (cobre PF, PRF, Receita e MJ quando os sites recusam o acesso direto).
+    # Só www.gov.br/pf|prf|receitafederal|mj conta como "Oficial" — ver tipo_gov(); estaduais (pm.ce.gov.br etc.) não.
     "gov.br": "Oficial",
 }
+RE_GOV_FEDERAL = re.compile(r"^https?://(?:www\.)?gov\.br/(?:pf|prf|receitafederal|mj)/", re.I)
+
+
+def tipo_gov(url: str, dom: str, tipo: str) -> str:
+    """Rebaixa para "Oficial-outro" qualquer *.gov.br que não seja PF, PRF, Receita ou MJ."""
+    d = (dom or "").lower().replace("www.", "")
+    if d.endswith(".gov.br"):
+        return "Oficial-outro" if tipo == "Oficial" else tipo
+    if "gov.br" in (url or "") and "news.google.com" not in url and not RE_GOV_FEDERAL.search(url):
+        return "Oficial-outro" if tipo == "Oficial" else tipo
+    return tipo
 
 
 def fonte_sites(http: Http, desde: date):
@@ -476,7 +515,7 @@ def fonte_sites(http: Http, desde: date):
             sites = " OR ".join(f"site:{d}" for d in g)
             for it in _gn_busca(http, f'"{termo}" ({sites})', desde, fim + timedelta(days=1)):
                 dom = it["fonte"] or ""
-                tipo = next((t for d, t in SITES_OFICIAIS.items() if d in dom), "Imprensa")
+                tipo = tipo_gov("", dom, next((t for d, t in SITES_OFICIAIS.items() if d in dom), "Imprensa"))
                 yield candidato(it["link"], it["titulo"], "", it.get("data"), dom or "news.google.com", tipo)
 
 
@@ -537,6 +576,8 @@ PROMPT = f"""Você extrai dados de notícias brasileiras sobre apreensões. Resp
 Escopo: apreensões com participação de Polícia Federal (inclui FICCO), Polícia Rodoviária Federal ou Receita Federal,
 envolvendo: {", ".join(SUBSTANCIAS)}. Ignore outras drogas (maconha, cocaína etc.), mas cite-as em "observacoes".
 Não são apreensões: incinerações, balanços/estatísticas, operações sem material apreendido descrito → relevante=false.
+Rebite/anfetamina com menos de 100 comprimidos (porte ou pequeno tráfico) fica fora; para LSD, ecstasy, MDA e MDMA
+o pequeno tráfico entra.
 Uma notícia pode ter várias ocorrências distintas (locais/datas diferentes): uma entrada em "eventos" para cada.
 
 Formato:
@@ -549,6 +590,9 @@ Formato:
   "presos": "Sim"|"Não"|"{NI}", "n_presos": int|null, "presos_obs": str|null,
   "arma": "Sim"|"Não"|"{NI}" (munição sem arma = "Não" e descreva em arma_detalhe), "arma_detalhe": str|null,
   "dinheiro": "Sim"|"Não"|"{NI}", "dinheiro_valor": número em reais|null,
+  "adolescentes": int|null (adolescentes apreendidos/conduzidos),
+  "origem": str|null (de onde a droga veio, se citado: "Rio de Janeiro/RJ", "México"), "origem_uf": "RJ"|null,
+  "destino": str|null (para onde ia, se citado), "destino_uf": "CE"|null,
   "itens": [{{"substancia": uma das categorias acima, "descricao": str,
              "qtd_kg": número|null (converta g e t para kg), "qtd_unidades": número|null,
              "unidade": "comprimidos"|"frascos"|"ampolas"|"micropontos"|"selos"|"litros"|...|null}}],
@@ -639,6 +683,37 @@ def fmt_num(v: float, casas=3) -> str:
     return s.rstrip("0").rstrip(",") if "," in s else s
 
 
+# termos padronizados do painel
+UNIDADES_PADRAO = {"comprimido": "comprimidos", "comprimidos": "comprimidos", "cartela": "cartelas", "frasco": "frascos",
+                   "ampola": "ampolas", "microponto": "micropontos", "selo": "selos", "unidade": "unidades", "porção": "porções",
+                   "porcao": "porções", "papelote": "papelotes", "invólucro": "invólucros", "recipiente": "recipientes",
+                   "pacote": "pacotes", "litro": "litros", "pino": "pinos"}
+PAISES = ["Bolívia", "Paraguai", "Uruguai", "Argentina", "Peru", "Colômbia", "Venezuela", "Chile", "México", "Panamá", "Estados Unidos",
+          "Portugal", "Espanha", "Holanda", "Países Baixos", "Bélgica", "Alemanha", "França", "Itália", "Reino Unido", "China", "Índia",
+          "África do Sul", "Canadá"]
+
+
+def padroniza_unidade(u: str | None) -> str | None:
+    if not u:
+        return u
+    base = re.sub(r"\s*\(.*\)$", "", str(u).strip().lower())
+    return UNIDADES_PADRAO.get(base, UNIDADES_PADRAO.get(base.rstrip("s"), base))
+
+
+def pais_de(txt: str | None) -> str:
+    if not txt:
+        return ""
+    return next((p for p in PAISES if p.lower() in txt.lower()), "Brasil" if re.search(r"/[A-Z]{2}\b", txt) else "")
+
+
+def rota_do_texto(texto: str) -> tuple[str, str]:
+    """Origem e destino citados no texto (sugestão para conferência)."""
+    t = texto or ""
+    o = re.search(r"(?:vind[oa]s? d[eoa]s?|enviad[oa]s? d[eoa]s?|procedente d[eoa]s?|despachad[oa]s? em|sa[íi]u d[eoa]s?|voo (?:vindo )?d[eoa]s?|origem:?)\s+([A-ZÁÉÍÓÚÂÊÔÃÕ][\wÀ-ú.' -]{2,40}?)(?=[,.;)]|\s+(?:com|para|rumo|e |onde)|$)", t)
+    dst = re.search(r"(?:com destino (?:a|à|ao|para)|destinad[oa]s? (?:a|à|ao|para)|rumo (?:a|à|ao)|que seguia para|seguiam? para|levaria para|destino:?)\s+([A-ZÁÉÍÓÚÂÊÔÃÕ][\wÀ-ú.' -]{2,40}?)(?=[,.;)]|\s+(?:com|onde|e )|$)", t)
+    return (o.group(1).strip() if o else "", dst.group(1).strip() if dst else "")
+
+
 def linha_painel(ev: dict, item: dict, evento_id: int, seq: int, c: dict, url: str) -> dict | None:
     sub = item.get("substancia")
     if sub not in SUBSTANCIAS or ev.get("instituicao") not in INSTITUICOES:
@@ -648,7 +723,9 @@ def linha_painel(ev: dict, item: dict, evento_id: int, seq: int, c: dict, url: s
         return None
     classe = SUBSTANCIAS[sub][0]
     kg, un = _num(item.get("qtd_kg")), _num(item.get("qtd_unidades"))
-    unidade = (item.get("unidade") or "unidades") if un is not None else None
+    if sub == "Anfetamina (rebite)" and (un is None or un < MIN_REBITE) and not kg:
+        return None                                   # rebite: só 100 comprimidos ou mais
+    unidade = padroniza_unidade(item.get("unidade") or "unidades") if un is not None else None
     if classe == "Precursor químico" and kg and kg >= 1000:
         qtd = f"≈ {fmt_num(kg / 1000, 1)} t"
     elif kg is not None and un is not None and sub == "Ecstasy/MDMA" and str(unidade).startswith("comprimido"):
@@ -662,13 +739,18 @@ def linha_painel(ev: dict, item: dict, evento_id: int, seq: int, c: dict, url: s
     else:
         qtd = "Não informada"
     presos, n = ev.get("presos") or NI, ev.get("n_presos")
-    presos_qtd = ev.get("presos_obs") or (str(n) if n is not None else "0" if presos == "Não"
-                                           else "Sim (nº não informado)" if presos == "Sim" else NI)
+    adol = ev.get("adolescentes") or 0
+    presos_qtd = (str(n) if n is not None else "0" if presos == "Não" else NI) + \
+        (f" (+{adol} adolescente{'s' if adol > 1 else ''})" if adol else "")       # formato padronizado: "N" ou "N (+A adolescentes)"
     arma, adet = ev.get("arma") or NI, ev.get("arma_detalhe")
     din, dval = ev.get("dinheiro") or NI, _num(ev.get("dinheiro_valor"))
     mun, uf = (ev.get("municipio") or "").strip(), (ev.get("uf") or "").strip().upper()
     mun, cod_ibge = municipio_oficial(mun, uf)
     obs = (ev.get("observacoes") or "").strip()
+    if ev.get("presos_obs") and ev["presos_obs"].lower() not in obs.lower():
+        obs = f"{obs} {ev['presos_obs']}.".strip()
+    if arma == "Não" and adet and adet.lower() not in obs.lower():
+        obs = f"{obs} {adet}.".strip()
     if ev.get("data_aproximada"):
         obs = ("Data aproximada. " + obs).strip()
     eid = f"BR{dt:%y}-{evento_id:03d}"
@@ -682,12 +764,14 @@ def linha_painel(ev: dict, item: dict, evento_id: int, seq: int, c: dict, url: s
         "qtd_kg": kg, "qtd_unidades": un, "unidade": unidade, "quantidade": qtd,
         "presos": presos, "n_presos": n, "presos_qtd": presos_qtd,
         "arma": arma, "arma_detalhe": adet,
-        "armas": f"Sim — {adet}" if arma == "Sim" and adet else f"Não ({adet})" if arma == "Não" and adet else arma,
+        "armas": (adet or "Arma de fogo") if arma == "Sim" else arma,
         "dinheiro": din, "dinheiro_valor": dval,
-        "dinheiro_txt": f"R$ {fmt_num(dval, 0)}" if dval else "Sim (valor não informado)" if din == "Sim" else din,
+        "dinheiro_txt": f"R$ {fmt_num(dval, 0)}" if dval else "Valor não informado" if din == "Sim" else din,
         "tipo_fonte": "Oficial" if c["tipo"].startswith("Oficial") else "Imprensa", "fonte_nome": c["fonte"] if "gov.br" in url else (urlparse(url).netloc.replace("www.", "") or c["fonte"]),
         "fonte_url": url, "fontes_secundarias": [], "fontes_extra": [], "observacoes": obs[:400],
         "revisar": bool(c.get("revisar")), "data_coleta": date.today().isoformat(), "cod_ibge": cod_ibge,
+        "origem": ev.get("origem") or "", "origem_uf": (ev.get("origem_uf") or "").upper(), "origem_pais": pais_de(ev.get("origem")),
+        "destino": ev.get("destino") or "", "destino_uf": (ev.get("destino_uf") or "").upper(), "destino_pais": pais_de(ev.get("destino")),
     } | {"confianca": None}
 
 
@@ -1283,6 +1367,7 @@ def modo_links(http, fila, est, desde, cont, seco, base):
         if url in ja or c["url"] in ja or url in est["urls_vistas"]:
             continue
         ja.add(url)
+        c = {**c, "tipo": tipo_gov(url, c.get("fonte", ""), c["tipo"])}
         dp = c.get("data_pub")
         base_txt = f"{c['titulo']} {c['resumo']}"
         subs = [k for k, (_, rx) in SUBSTANCIAS.items() if re.search(rx, base_txt, re.I)]
@@ -1308,12 +1393,18 @@ def modo_links(http, fila, est, desde, cont, seco, base):
                 dup = _ja_na_base(f"{base_txt} {txt[:3000]}", dp, subs, base)
             elif c.get("ler_corpo"):
                 continue
+        if subs and set(subs) <= {"Anfetamina (rebite)"}:      # só rebite: precisa de 100 comprimidos ou mais
+            q = qtd_rebite(f"{base_txt} {txt[:8000]}")
+            if q is not None and q < MIN_REBITE:
+                cont["rebite_pequeno"] = cont.get("rebite_pequeno", 0) + 1
+                continue
         fato, alerta_dt = data_do_fato(f"{base_txt} {txt}", dp)
         item = {"url": url, "url_original": c["url"], "titulo": c["titulo"],
                 "data_pub": dp.isoformat() if dp else "", "fonte": c["fonte"], "tipo": c["tipo"],
                 "substancias": subs, "trecho": trecho, "alerta_ice": ice,
                 "data_fato": fato.isoformat() if fato else "", "alerta_data": alerta_dt or "",
-                "titulo_generico": bool(c.get("ler_corpo")), "descoberto_em": date.today().isoformat()}
+                "titulo_generico": bool(c.get("ler_corpo")),
+                **dict(zip(("rota_origem", "rota_destino"), rota_do_texto(f"{base_txt} {txt[:5000]}"))), "descoberto_em": date.today().isoformat()}
         if dup:
             item["evento_base"] = dup
             repetidos.append(item)
@@ -1325,11 +1416,14 @@ def modo_links(http, fila, est, desde, cont, seco, base):
         if len(g) > 1 or feitos >= MAX_COMPLEMENTAR:
             continue
         h = g[0]; feitos += 1
-        for f in fontes_complementares(http, h["titulo"], para_data(h["data_pub"]), ja | set(est["urls_vistas"])):
+        for f in fontes_complementares(http, h["titulo"], para_data(h["data_pub"]), ja | set(est["urls_vistas"]),
+                                       locais=lugares(f"{h['titulo']} {h.get('trecho', '')[:400]}")):
             ja.add(f["url"])
             novos.append({**h, "url": f["url"], "url_original": f["url"], "titulo": f["titulo"], "fonte": f["fonte"],
-                          "tipo": "Imprensa", "trecho": "", "complementar": True})
+                          "tipo": "Imprensa", "trecho": "", "complementar": True, "grupo_de": h["url"]})
     log.info("Busca complementar: %d casos consultados.", feitos)
+    if cont.get("rebite_pequeno"):
+        log.info("Rebite abaixo de %d comprimidos: %d notícias descartadas.", MIN_REBITE, cont["rebite_pequeno"])
     pend += novos
     extras = json.loads(EXTRA_JSON.read_text("utf-8")) if EXTRA_JSON.exists() else {}
     for r in repetidos:                      # notícia de caso já registrado = fonte extra desse caso
@@ -1366,11 +1460,34 @@ def _palavras(t: str) -> set:
     return {w for w in re.findall(r"[a-z0-9]+", sem_acento(t)) if len(w) > 2 and w not in _PARADAS}
 
 
+_NAO_LUGAR = set(sem_acento(w) for w in """policia federal rodoviaria receita civil militar prf pf pm pmrn pmce
+    correios brasil operacao delegacia denarc ficco justica ministerio governo estado secretaria aeroporto internacional
+    rodovia br""".split())
+RE_LUGAR = re.compile(r"\b(?:em|de|no|na|para)\s+((?:[A-ZÀ-Ý][\wÀ-ÿ'-]+)(?:\s+(?:d[aeo]s?\s+)?[A-ZÀ-Ý][\wÀ-ÿ'-]+)*)")
+
+
+def lugares(t: str) -> set:
+    """Nomes de lugar citados ("em Porto Nacional", "no Tocantins"), sem acento e em minúsculas."""
+    out = set()
+    for m in RE_LUGAR.finditer(t or ""):
+        nome = sem_acento(m.group(1)).lower().strip()
+        nome = re.sub(r"/[a-z]{2}$", "", nome)
+        if nome and nome.split()[0] not in _NAO_LUGAR and len(nome) > 3:
+            out.add(nome)
+    return out
+
+
 def agrupar(pend: list) -> list:
-    """Junta notícias do mesmo caso: substância em comum, datas a até 3 dias e títulos parecidos."""
-    grupos = []
-    for p in sorted(pend, key=lambda x: (x["tipo"] != "Oficial", x["data_pub"] or "")):
+    """Junta notícias do mesmo caso: substância em comum, datas a até 3 dias e (títulos parecidos ou mesmo lugar).
+    Fontes achadas pela busca complementar ficam sempre no grupo do caso que as originou."""
+    grupos, por_url = [], {}
+    for p in sorted(pend, key=lambda x: (x.get("complementar", False), x["tipo"] != "Oficial", x["data_pub"] or "")):
+        if p.get("grupo_de") in por_url:
+            por_url[p["grupo_de"]].append(p)
+            por_url[p["url"]] = por_url[p["grupo_de"]]
+            continue
         wp, dp = _palavras(p["titulo"] + " " + p.get("trecho", "")[:200]), para_data(p["data_pub"])
+        lp = lugares(p["titulo"] + " " + p.get("trecho", "")[:400])
         alvo = None
         for g in grupos:
             h = g[0]
@@ -1383,7 +1500,14 @@ def agrupar(pend: list) -> list:
             if wp and wh and len(wp & wh) / len(wp | wh) >= 0.3:
                 alvo = g
                 break
+            fd = [para_data(x.get("data_fato") or x["data_pub"]) for x in (p, h)]
+            mesma_data = fd[0] and fd[1] and abs((fd[0] - fd[1]).days) <= 1
+            if mesma_data and lp and lp & lugares(h["titulo"] + " " + h.get("trecho", "")[:400]) \
+                    and set(p["substancias"]) & set(h["substancias"]):
+                alvo = g
+                break
         (alvo.append(p) if alvo else grupos.append([p]))
+        por_url[p["url"]] = alvo or grupos[-1]
     return grupos
 
 
@@ -1399,6 +1523,9 @@ def _pendentes_md(pend: list, extras: dict | None = None) -> str:
         dt = para_data(h["data_pub"])
         L.append(f"## {i}. {dt:%d/%m/%Y} · {h['titulo']}" if dt else f"## {i}. s/d · {h['titulo']}")
         L.append(f"Substâncias citadas: {', '.join(h['substancias']) or '—'} · {len(g)} fonte(s)")
+        rotas = {(p.get("rota_origem"), p.get("rota_destino")) for p in g if p.get("rota_origem") or p.get("rota_destino")}
+        for o, dd in sorted(rotas, key=str):
+            L.append(f"Rota citada: origem {o or '—'} → destino {dd or '—'}")
         fatos = sorted({p["data_fato"] for p in g if p.get("data_fato") and p["data_fato"] != p.get("data_pub")})
         if fatos:
             L.append("Data do fato segundo o texto: " + ", ".join(f"{para_data(f):%d/%m/%Y}" for f in fatos))
@@ -1454,9 +1581,10 @@ def _gn_busca(http, consulta: str, ini: date, fim: date) -> list:
     return out
 
 
-def fontes_complementares(http, titulo: str, data_pub, excluir: set, max_n: int = 3) -> list:
-    """Outras matérias sobre o mesmo caso: busca pelas palavras do título, em ±3 dias, e exige título parecido."""
-    if not data_pub:
+def fontes_complementares(http, titulo: str, data_pub, excluir: set, max_n: int = 3, locais: set | None = None) -> list:
+    """Outras matérias sobre o mesmo caso: busca pelas palavras do título, em ±3 dias, e exige título parecido
+    e o mesmo lugar (município/estado) citado. Título sem lugar identificável = genérico demais: não busca."""
+    if not data_pub or not locais:
         return []
     alvo = _palavras(titulo)
     chave = sorted((w for w in alvo if not w.isdigit()), key=len, reverse=True)[:5]
@@ -1467,6 +1595,8 @@ def fontes_complementares(http, titulo: str, data_pub, excluir: set, max_n: int 
         w = _palavras(it["titulo"])
         if not w or len(w & alvo) / len(w | alvo) < 0.3:
             continue
+        if not (locais & lugares(it["titulo"]) or any(l in sem_acento(it["titulo"]).lower() for l in locais)):
+            continue                                   # outro município: caso diferente
         url = _resolver_gnews(it["link"], http)
         if "news.google.com" in url or url in excluir or url in {x["url"] for x in out}:
             continue

@@ -67,6 +67,10 @@ O script não publica no painel. Na segunda-feira, envie `dados/apreensoes.json`
 - **PF**: a listagem do site só volta cerca de três meses; meses anteriores vêm da busca interna por termo.
 - **Imprensa**: quando o texto completo não abre, usa título e resumo e marca para revisão.
 - Os totais refletem o que os órgãos e a imprensa divulgam: são indicadores, não estatística oficial.
+- **Rebite (anfetamina)**: só entra com 100 comprimidos ou mais. Porte e pequeno tráfico de rebite ficam fora; para LSD, ecstasy, MDA e MDMA o pequeno tráfico entra.
+- **Fonte "Oficial"**: só páginas gov.br da PF, PRF, Receita e MJ. Sites estaduais (ex.: pm.ce.gov.br) aparecem como "Oficial (outro órgão)" e precisam citar órgão federal.
+- **Balanços e estatísticas** ("em sete meses", "no ano", "balanço", "acumulado") são descartados: não são apreensões.
+- **Busca complementar** só aceita matérias que citem o mesmo lugar do caso; títulos sem lugar identificável não geram busca.
 
 
 ## Laboratórios clandestinos (espaço à parte)
