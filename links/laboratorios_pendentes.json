@@ -623,5 +623,65 @@
   "esfera": "Estadual",
   "equipamentos": [],
   "riscos": []
+ },
+ {
+  "url": "https://www.bahianoticias.com.br/amp/noticia/324408-policia-militar-prende-suspeito-e-desarticula-laboratorio-de-drogas-no-bairro-barro-duro",
+  "url_original": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxNUFdGaGhFbmlwZENzNXpOSGFRQy1NNlR2X0ZWSzNFeUg4ajk3SEFuVUdQc0R5Z1Awbk9mbWJOQ3o0NGRkSnRlSkRCQjF0UFdZR2J5UXlVUmd1RmpadS1UTHBZeWtyWl8zclJlQUozZkd4bnJVQkE4NWNsRXp2VV92Q2ZiYXo0dTNnN0N6a1BXMDBuU3ExVmRpRHlHMUd0WVVQN2IySXBtQ1dUWjk3bTBlMGV5aFRfbHk1SmFoNE5xNEZuTWdQbUZTOVMwOXp4WTBSUUtJWGJWOA?oc=5",
+  "titulo": "PM-BA prende suspeito e desativa laboratório de drogas em Salvador",
+  "fonte": "bahianoticias.com.br",
+  "tipo": "Imprensa",
+  "data_pub": "2026-12-07",
+  "data_fato": "2026-12-05",
+  "alerta_data": "",
+  "trecho": "Polícia Militar prende suspeito e desarticula laboratório de drogas no bairro Barro Duro Por Redação Um homem foi preso e um ponto usado para refinar e embalar drogas foi desativado pela Polícia Militar no último sábado (5), no bairro de Jardim Nova Esperança, conhecido como Barro Duro, em Salvador. A ação aconteceu na Rua Bela Vista da Ceasa, depois de uma troca de tiros entre policiais e suspeitos. Segundo a PM, equipes da 49ª Companhia Independente de Polícia Militar (CIPM-BA) faziam patrulhamento na região quando viram um grupo de homen",
+  "so_titulo": false,
+  "ja_registrado": null,
+  "substancias": [],
+  "tipo_lab": "Refino de cocaína",
+  "tipos_citados": [
+   "Refino de cocaína",
+   "Processamento, corte e embalagem"
+  ],
+  "grupo_droga": [
+   "Cocaína/crack"
+  ],
+  "drogas_alvo": [],
+  "escala": "Não informado",
+  "tipo_local": "Residência",
+  "situacao": "Inativo/abandonado",
+  "esfera": "Estadual",
+  "equipamentos": [
+   "balança de precisão"
+  ],
+  "riscos": []
+ },
+ {
+  "url": "https://www.patosja.com.br/Policiais/pm-prende-suspeito-de-trafico-e-encontra-estrutura-de-refino-de-cocaina-em-uberlandia",
+  "url_original": "https://news.google.com/rss/articles/CBMivwFBVV95cUxQYUlTWjNGWFYtS0JQaXlJTFBXckVLMnlDOTRzZHFDTnRUV3pna05hLVFRcVdWTXM5d3pielNidk15YUp0bjc0WjhIdlRlRFRhYlVEUWI4ZGJmN1p1bG9fdWhVRXZqZ29zQkJ4RF9kS3F5aUN3Rk5tVy1xMVFQUm5odmdaS1h5dnNLdlA2d3hVSi1iVnN6NFJhdWdGTVZDdVRkeUpWdGQ1aUJiY1ExYjNtVmpkS1FFWXR1NnVpVE8yaw?oc=5",
+  "titulo": "PM prende suspeito de tráfico e encontra estrutura de refino de cocaína em Uberlândia",
+  "fonte": "patosja.com.br",
+  "tipo": "Imprensa",
+  "data_pub": "2026-12-08",
+  "data_fato": "",
+  "alerta_data": "",
+  "trecho": "PM prende suspeito de tráfico e encontra estrutura de refino de cocaína em Uberlândia Ocorrência resultou na apreensão de entorpecentes, dinheiro e equipamento Um homem foi preso suspeito de tráfico de drogas após a Polícia Militar localizar uma estrutura utilizada para o refino de cocaína em Uberlândia. A ocorrência também resultou na apreensão de entorpecentes, dinheiro e equipamentos que seriam utilizados no crime. A operação foi desencadeada após levantamentos e monitoramento realizados pela Seção de Inteligência do 53º Batalhão da Polícia Mili",
+  "so_titulo": false,
+  "ja_registrado": null,
+  "substancias": [],
+  "tipo_lab": "Refino de cocaína",
+  "tipos_citados": [
+   "Refino de cocaína",
+   "Processamento, corte e embalagem"
+  ],
+  "grupo_droga": [
+   "Cocaína/crack"
+  ],
+  "drogas_alvo": [],
+  "escala": "Pequeno",
+  "tipo_local": "Residência",
+  "situacao": "Não informado",
+  "esfera": "Estadual",
+  "equipamentos": [],
+  "riscos": []
  }
 ]
