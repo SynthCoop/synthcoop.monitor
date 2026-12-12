@@ -683,5 +683,57 @@
   "esfera": "Estadual",
   "equipamentos": [],
   "riscos": []
+ },
+ {
+  "url": "https://gcmais.com.br/tv-cidade?v=_7KzGelWsGc",
+  "url_original": "https://news.google.com/rss/articles/CBMiWEFVX3lxTE00cmdLODYxcTF4MnRLeTFFNDdYeWxFSW16cnRQcGJGVm5vZFg3X256VjM1MlNIVjdyNXhZRnVFZHUwYzVCSVpYTzRGRUw4bDR2QzRTbGIwbEc?oc=5",
+  "titulo": "Polícia fecha laboratório de drogas montado em apartamento na capital | Cidade 190",
+  "fonte": "gcmais.com.br",
+  "tipo": "Imprensa",
+  "data_pub": "2026-12-09",
+  "data_fato": "",
+  "alerta_data": "",
+  "trecho": "TV Cidade A TV Cidade Fortaleza oferece aos cearenses a programação de excelência da Record TV. Além disso, tem uma grade de programas locais rica e com a cara da cidade. Gravado Polícia fecha laboratório de drogas montado em apartamento na capital | Cidade 190 O próximo programa da TV Cidade entra no ar em 12/12 às 12:00. Programação local",
+  "so_titulo": false,
+  "ja_registrado": null,
+  "substancias": [],
+  "tipo_lab": "Não classificado",
+  "tipos_citados": [],
+  "grupo_droga": [
+   "Não identificada"
+  ],
+  "drogas_alvo": [],
+  "escala": "Pequeno",
+  "tipo_local": "Residência",
+  "situacao": "Não informado",
+  "esfera": "Não informado",
+  "equipamentos": [],
+  "riscos": []
+ },
+ {
+  "url": "https://gcmais.com.br/videos?v=_7KzGelWsGc",
+  "url_original": "https://news.google.com/rss/articles/CBMiVEFVX3lxTFBYVUExeWVxVUxqUUt3dnFfNVRjLVJEOHptT2Jqai0xOWgzN0JxZWE0NHlBa3JDc2w1UkROenV2SW9KbDYyQzMzakJZVXFURTFzRWRZcQ?oc=5",
+  "titulo": "Polícia fecha laboratório de drogas montado em apartamento na capital | Cidade 190",
+  "fonte": "gcmais.com.br",
+  "tipo": "Imprensa",
+  "data_pub": "2026-12-10",
+  "data_fato": "",
+  "alerta_data": "",
+  "trecho": "Detalhes do vídeo Polícia fecha laboratório de drogas montado em apartamento na capital | Cidade 190 Compartilhe Copiar linkWhatsAppFacebookXTelegramLinkedInThreads",
+  "so_titulo": false,
+  "ja_registrado": null,
+  "substancias": [],
+  "tipo_lab": "Não classificado",
+  "tipos_citados": [],
+  "grupo_droga": [
+   "Não identificada"
+  ],
+  "drogas_alvo": [],
+  "escala": "Pequeno",
+  "tipo_local": "Residência",
+  "situacao": "Não informado",
+  "esfera": "Não informado",
+  "equipamentos": [],
+  "riscos": []
  }
 ]

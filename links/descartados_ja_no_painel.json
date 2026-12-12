@@ -362,5 +362,25 @@
   "titulo_generico": false,
   "descoberto_em": "2026-12-04",
   "evento_base": "BR26-087"
+ },
+ {
+  "url": "https://www.gov.br/receitafederal/pt-br/assuntos/noticias/2026/dezembro/receita-federal-e-policia-civil-apreendem-mais-de-mil-comprimidos-de-ecstasy-em-mossoro-rn",
+  "url_original": "https://news.google.com/rss/articles/CBMi9AFBVV95cUxOdk1zUC05NGE0aGFKa09LWWVjZmZmQnJ3ZmhYMmNrZlRYTWx0N2NRYjktbUxnVzZhZ2t3RWNNWE85S0dZbkFMSnVTODNJYTFwU21pTHBuS3lKam0wSUpqWkZvRUgxUHcyUzhRV2wxNWU5Wkw1clFVeG9OUHRkLXVLVkdRb09rejBHRnhwVkxObVl4cXdwQzJBQ0pGOExnajhpY0NDOXFHb3N2VnJRbFRzMUE5UDcyYU1QbW03VEpWQzlvWjhJbDlyNmZ4WnZxZFN3UkdLazYtc1hRTTkwcW5wVDBjcUlMdjNteGpuTEdyVVM0Z1Nk?oc=5",
+  "titulo": "Receita Federal e Polícia Civil apreendem mais de mil comprimidos de ecstasy em Mossoró/RN",
+  "data_pub": "2026-12-10",
+  "fonte": "gov.br",
+  "tipo": "Oficial",
+  "substancias": [
+   "Ecstasy/MDMA"
+  ],
+  "trecho": "",
+  "alerta_ice": false,
+  "data_fato": "",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "rota_origem": "",
+  "rota_destino": "",
+  "descoberto_em": "2026-12-12",
+  "evento_base": "BR26-090"
  }
 ]
