@@ -382,5 +382,25 @@
   "rota_destino": "",
   "descoberto_em": "2026-12-12",
   "evento_base": "BR26-090"
+ },
+ {
+  "url": "https://www.blogdeassis.com.br/2026/12/12/receita-federal-e-policia-civil-apreendem-mais-de-mil-comprimidos-de-ecstasy-em-mossoro-rn/483685/",
+  "url_original": "https://news.google.com/rss/articles/CBMi1wFBVV95cUxQMVpBVmpPbGp3TElVSXc5VVdwUUUxTHNuQlZqLUFSNjR2RmZEYzJYeHRBMFU2cHhwdXlnaUE1bmE5dnh1M0dlUTl2QUFWVGI0MzVLNW9ldUU1THk0b2Z6anN1a19WYUhFbEx6Q0s3MjhaVDBMMmM3QmZxdVU3UXotSGlEU3NBT3FaTERORkpFZWh4NVo1dTF4QVRWM1hGVUlzdkFoQUo1WjlBUmU0aWozWGdTWGVobXV3Vmx6OU9icVc0TUVsWVc0VFVhT1RyOGp6MlJJNm90MA?oc=5",
+  "titulo": "Receita Federal e Polícia Civil apreendem mais de mil comprimidos de ecstasy em Mossoró/RN",
+  "data_pub": "2026-12-12",
+  "fonte": "https://www.blogdeassis.com.br",
+  "tipo": "Imprensa",
+  "substancias": [
+   "Ecstasy/MDMA"
+  ],
+  "trecho": "",
+  "alerta_ice": false,
+  "data_fato": "",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "rota_origem": "",
+  "rota_destino": "",
+  "descoberto_em": "2026-12-15",
+  "evento_base": "BR26-090"
  }
 ]

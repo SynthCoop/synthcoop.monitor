@@ -1,1 +1,21 @@
-[]
+[
+ {
+  "url": "https://ocamera.com.br/policia-civil-e-receita-federal-prendem-mulher-e-apreendem-mais-de-mil-comprimidos-de-ecstasy-em-mossoro/",
+  "url_original": "https://news.google.com/rss/articles/CBMixwFBVV95cUxNS19nNkpFZmZDdzg0c3ZqbzZLdEh3djh4TVRSOUNiT2lJZWZvaHE3Y1J1cHAya1hDM19aTjhCNXZkamR4d01iTmlRbmpUU05JS0E3UzEzZmlWUUdJR3lGUk9tOGM1Y2dVTW9MeXJaT0hfQjQ5RkxRNU50RWVXejdpUHlicjJGNGF6ZXpUWVQ1aWxCZXBubW1pVV9YMGFzME1UaV9lcnlxSENvblhCbThHSUs5ZzRDdHVPazNNdlNNZXl4YlgtbUJR?oc=5",
+  "titulo": "Polícia Civil e Receita Federal prendem mulher e apreendem mais de mil comprimidos de ecstasy em Mossoró",
+  "data_pub": "2026-12-14",
+  "fonte": "https://ocamera.com.br",
+  "tipo": "Imprensa",
+  "substancias": [
+   "Ecstasy/MDMA"
+  ],
+  "trecho": "Droga saiu do Rio de Janeiro com destino a Mossoró no Rio Grande do Norte. Policiais civis da Delegacia de Narcóticos (DENARC) , em ação conjunta com a Receita Federal, prenderam em flagrante, nesta segunda feira 7 de dezembro de 2026, uma mulher no bairro Paredões em Mossoró, no Oeste Potiguar. De acordo com o delegado Elvis Tavares, a abordagem se deu no momento em que mulher recebia uma encomenda contendo mais de 1.000 comprimidos de ecstasy. Ainda de acordo com o delegado, a droga veio do Rio de Janeiro com destino a Mossoró. Cada comprimido pode custar até R$ 150, e o valor total da apree",
+  "alerta_ice": false,
+  "data_fato": "2026-12-07",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "rota_origem": "Rio de Janeiro",
+  "rota_destino": "Mossoró no Rio Grande do Norte",
+  "descoberto_em": "2026-12-15"
+ }
+]
