@@ -29,5 +29,37 @@
    "balança de precisão"
   ],
   "riscos": []
+ },
+ {
+  "url": "https://www.portaldenoticias.com.br/noticia/45518/sao-jeronimo-rs/seguranca/policia-civil-desmantela-laboratorio-de-cocaina-e-prende-duas-pessoas-em-charqueadas.html",
+  "url_original": "https://news.google.com/rss/articles/CBMi-AFBVV95cUxPRHpMc0g5SjdIOFFOaFFObWp0bjlkR28yclo3RWtLeFd3ck94LWFuZnBuSFYyUjFFOE0tMFNnSGhBcG0wUHdFVndvTWlLc2dJMG94Y09CUFpTMkF0cUJIRlZ3c2RDM29IMy1BM3FHZjViQ2NUNVBNMHNFWTMtUm40SFRSbksydEplQXRDUUIzdTBXeDQtdURBOWozZHNhYU92Y1M1YW1rbEk0N2F5YmRNZ2wtb0tEMmZyX0dPTTZ4S1EtRlgzYXJvY2MySjlyS2FyY0M3Z29hZWFNUndhUHgtSXAxT1c1RUI4OXNxU1FhaXBVWEpab2kxZQ?oc=5",
+  "titulo": "Polícia Civil desmantela laboratório de cocaína e prende duas pessoas em Charqueadas",
+  "fonte": "portaldenoticias.com.br",
+  "tipo": "Imprensa",
+  "data_pub": "2026-12-15",
+  "data_fato": "",
+  "alerta_data": "",
+  "trecho": "Polícia Civil desmantela laboratório de cocaína e prende duas pessoas em Charqueadas Operação apreendeu mais de um quilo da droga e uma prensa hidráulica utilizada na preparação e prensagem do entorpecente A Polícia Civil desmantelou um laboratório clandestino de preparação e prensagem de cocaína em Charqueadas. Durante a ação, policiais da Delegacia de Polícia do município prenderam em flagrante um homem e uma mulher, suspeitos de envolvimento com o tráfico de drogas. De acordo com o delegado Marco Schalmes, no local f",
+  "so_titulo": false,
+  "ja_registrado": null,
+  "substancias": [],
+  "tipo_lab": "Misto",
+  "tipos_citados": [
+   "Refino de cocaína",
+   "Comprimidos",
+   "Processamento, corte e embalagem"
+  ],
+  "grupo_droga": [
+   "Cocaína/crack"
+  ],
+  "drogas_alvo": [],
+  "escala": "Não informado",
+  "tipo_local": "Outro/não informado",
+  "situacao": "Não informado",
+  "esfera": "Estadual",
+  "equipamentos": [
+   "prensa"
+  ],
+  "riscos": []
  }
 ]

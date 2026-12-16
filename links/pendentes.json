@@ -17,5 +17,24 @@
   "rota_origem": "Rio de Janeiro",
   "rota_destino": "Mossoró no Rio Grande do Norte",
   "descoberto_em": "2026-12-15"
+ },
+ {
+  "url": "https://www.policiacivil.pr.gov.br/Noticia/PCPR-e-Receita-Federal-prendem-duas-mulheres-e-apreendem-25-quilos-de-ecstasy-em-Barracao",
+  "url_original": "https://news.google.com/rss/articles/CBMizAFBVV95cUxPMm5sRU9RLUdCTXEtanB1MWdydXBIek52c2haYXhBRWptaXNPa2NyOUVmYzFzUHNHWlIyZVpNTThMWUZ5NGVyNERpajhMblJPSWt2VS1rR1U5elF1VVp1ODlBNzJMal9nSHVXU0pNUnVGMkRpT0x2VjI2S05RcWRPT05mTWJKeFFJSXYwbFFRWkltVk5oOFo2TDZWTVRPTGxfMVR1ZGcyNmhZbzBXYmxzU0FVZURFQ21COEk3XzAxT3J4UU1DQml5cEV1MFg?oc=5",
+  "titulo": "PCPR e Receita Federal prendem duas mulheres e apreendem 2,5 quilos de ecstasy em Barracão",
+  "data_pub": "2026-12-16",
+  "fonte": "policiacivil.pr.gov.br",
+  "tipo": "Oficial-outro",
+  "substancias": [
+   "Ecstasy/MDMA"
+  ],
+  "trecho": "",
+  "alerta_ice": false,
+  "data_fato": "",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "rota_origem": "",
+  "rota_destino": "",
+  "descoberto_em": "2026-12-16"
  }
 ]

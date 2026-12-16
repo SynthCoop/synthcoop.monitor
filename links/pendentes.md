@@ -1,9 +1,13 @@
-# Notícias candidatas — 1 casos, 1 links (atualizado em 15/12/2026 07:38)
+# Notícias candidatas — 2 casos, 2 links (atualizado em 16/12/2026 20:10)
 
 Cole este conteúdo no chat do Claude e peça: “extraia as apreensões destes casos e atualize o painel”.
 Notícias sobre casos que já estão no painel foram descartadas automaticamente.
 
-## 1. 14/12/2026 · Polícia Civil e Receita Federal prendem mulher e apreendem mais de mil comprimidos de ecstasy em Mossoró
+## 1. 16/12/2026 · PCPR e Receita Federal prendem duas mulheres e apreendem 2,5 quilos de ecstasy em Barracão
+Substâncias citadas: Ecstasy/MDMA · 1 fonte(s)
+- [Oficial (outro órgão)] policiacivil.pr.gov.br: https://www.policiacivil.pr.gov.br/Noticia/PCPR-e-Receita-Federal-prendem-duas-mulheres-e-apreendem-25-quilos-de-ecstasy-em-Barracao
+
+## 2. 14/12/2026 · Polícia Civil e Receita Federal prendem mulher e apreendem mais de mil comprimidos de ecstasy em Mossoró
 Substâncias citadas: Ecstasy/MDMA · 1 fonte(s)
 Rota citada: origem Rio de Janeiro → destino Mossoró no Rio Grande do Norte
 Data do fato segundo o texto: 07/12/2026
