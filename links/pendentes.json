@@ -36,5 +36,106 @@
   "rota_origem": "",
   "rota_destino": "",
   "descoberto_em": "2026-12-16"
+ },
+ {
+  "url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-rotam-prendem-homem-por-trafico-de-drogas",
+  "url_original": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/pf-e-rotam-prendem-homem-por-trafico-de-drogas",
+  "titulo": "PF e ROTAM prendem homem por tráfico de drogas",
+  "data_pub": "2026-12-01",
+  "fonte": "gov.br/pf",
+  "tipo": "Oficial",
+  "substancias": [
+   "Ecstasy/MDMA",
+   "Metanfetamina",
+   "Anfetamina (rebite)"
+  ],
+  "trecho": "ssa quarta-feira (16/12), em Goiânia. A prisão ocorreu após troca de informações entre a Polícia Federal e a Polícia Militar de Goiás (por meio da ROTAM). Durante a ação, foram apreendidas aproximadamente 80kg de substâncias entorpecentes, incluindo metanfetamina, maconha, cocaína e ecstasy, além de outros materiais relacionados à prática criminosa. O preso foi encaminhado à Superintendência Regional da Polícia Federal em Goiás, onde foram adotadas as providências legais cabíveis. Comunicação Social da Polícia Federal",
+  "alerta_ice": false,
+  "data_fato": "2025-12-16",
+  "alerta_data": "Conferir data: texto diz 'quarta-feira (16/12)', mas 16/12/2025 não cai nesse dia da semana; data no texto (16/12/2025) está 350 dias antes da publicação (01/12/2026).",
+  "titulo_generico": true,
+  "rota_origem": "",
+  "rota_destino": "",
+  "descoberto_em": "2026-12-18"
+ },
+ {
+  "url": "https://www.policiacivil.pr.gov.br/Galeria-de-Imagens/PCPR-e-Receita-Federal-prendem-duas-mulheres-e-apreendem-25-quilos-de-ecstasy-em",
+  "url_original": "https://news.google.com/rss/articles/CBMizwFBVV95cUxPTWstY0VfUjYta1ZvY1pCVEh6ODNyb05tWEQ2NmRDU1hNd0xENVgybWx2VXF5NVBpbzZ3ZDV5QjNiQXlMNGtSTzdiZmpsTVpjMGQ2SkJTTWtQaWRINTlMRkJsNWhqY21ZQkhFSHhmNzlidmhlN1NnS3pFZ1FKdTZzMmpyaVZGR1lzTzg0bjk4QVNlZmRxdERqTmhtWklSV2M3eWwycWd2TFVZLVUwamRiU2RDMWI4VTV3LW9jVHB1bnV5Q3VPd203MmVBSlVVMUU?oc=5",
+  "titulo": "PCPR e Receita Federal prendem duas mulheres e apreendem 2,5 quilos de ecstasy em Barracão",
+  "data_pub": "2026-12-16",
+  "fonte": "policiacivil.pr.gov.br",
+  "tipo": "Oficial-outro",
+  "substancias": [
+   "Ecstasy/MDMA"
+  ],
+  "trecho": "",
+  "alerta_ice": false,
+  "data_fato": "",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "rota_origem": "",
+  "rota_destino": "",
+  "descoberto_em": "2026-12-18"
+ },
+ {
+  "url": "https://newsrondonia.com.br/policia/2026/12/17/denarc-e-receita-federal-apreendem-794-comprimidos-de-drogas-sinteticas-enviados-de-sp-a-ariquemes/",
+  "url_original": "https://news.google.com/rss/articles/CBMi3wFBVV95cUxNMzEyV0t2NFJYTWx3NnVqOG9GQTJhYUJ0V1FLVE5iam96Z3BJakZvbWFzN3N0eTlfRWJ2MGhrUHNmTjNDN0V4VldpZ0hhek9sazFJYVFrNzZSTlM4LXhhYkNRekhia1paOEhhdUx0VFFLTlc0bXJ5Y3JwcnVrUUZOdzZlaTlwM2Y5NE9fTkpCOUQxbF9RVlJfb1lxZ3ppRk9iX1RHUjQzZS1QV2hsZk5FSGlnQlJzZ25YQmdfcndLMk1nS0dxLUtyRzZzRVN3ZHdfMGxOd1NoaUgxTlk2Y19N?oc=5",
+  "titulo": "Denarc e Receita Federal apreendem 794 comprimidos de drogas sintéticas enviados de SP a Ariquemes",
+  "data_pub": "2026-12-17",
+  "fonte": "https://newsrondonia.com.br",
+  "tipo": "Imprensa",
+  "substancias": [
+   "Outras sintéticas"
+  ],
+  "trecho": "- Ação conjunta do Denarc, Receita Federal e Núcleo de Inteligência da Polícia Civil de Ariquemes (RO) apreendeu 794 comprimidos de drogas sintéticas. - A remessa de entorpecentes foi enviada de São Paulo para Ariquemes e, após identificação da encomenda suspeita, equipes localizaram a residência de uma mulher de 34 anos. - A operação, no âmbito da Operação BCCO Protetor das Fronteiras, resultou na prisão em flagrante da suspeita, que responderá por tráfico interestadual de drogas. Resumo gerado por ferramenta de IA do News Rondônia Uma ação conjunta entre o Departamento de Narcóticos (Denarc)",
+  "alerta_ice": false,
+  "data_fato": "2026-12-17",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "rota_origem": "SP a Ariquemes Denarc",
+  "rota_destino": "",
+  "descoberto_em": "2026-12-18"
+ },
+ {
+  "url": "https://www.rondoniagora.com/policia/mulher-e-presa-com-794-comprimidos-de-drogas-sinteticas-enviados-de-sao-paulo-para-ariquemes",
+  "url_original": "https://www.rondoniagora.com/policia/mulher-e-presa-com-794-comprimidos-de-drogas-sinteticas-enviados-de-sao-paulo-para-ariquemes",
+  "titulo": "Mulher é presa com 794 comprimidos de drogas sintéticas enviados de São Paulo para Ariquemes",
+  "data_pub": "2026-12-17",
+  "fonte": "rondoniagora.com",
+  "tipo": "Imprensa",
+  "substancias": [
+   "Outras sintéticas"
+  ],
+  "trecho": "",
+  "alerta_ice": false,
+  "data_fato": "2026-12-17",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "rota_origem": "SP a Ariquemes Denarc",
+  "rota_destino": "",
+  "descoberto_em": "2026-12-18",
+  "complementar": true,
+  "grupo_de": "https://newsrondonia.com.br/policia/2026/12/17/denarc-e-receita-federal-apreendem-794-comprimidos-de-drogas-sinteticas-enviados-de-sp-a-ariquemes/"
+ },
+ {
+  "url": "https://www.oobservador.com/2026/12/mulher-e-presa-com-794-comprimidos-de.html",
+  "url_original": "https://www.oobservador.com/2026/12/mulher-e-presa-com-794-comprimidos-de.html",
+  "titulo": "Mulher é presa com 794 comprimidos de drogas sintéticas enviados de São Paulo para Rondônia",
+  "data_pub": "2026-12-17",
+  "fonte": "oobservador.com",
+  "tipo": "Imprensa",
+  "substancias": [
+   "Outras sintéticas"
+  ],
+  "trecho": "",
+  "alerta_ice": false,
+  "data_fato": "2026-12-17",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "rota_origem": "SP a Ariquemes Denarc",
+  "rota_destino": "",
+  "descoberto_em": "2026-12-18",
+  "complementar": true,
+  "grupo_de": "https://newsrondonia.com.br/policia/2026/12/17/denarc-e-receita-federal-apreendem-794-comprimidos-de-drogas-sinteticas-enviados-de-sp-a-ariquemes/"
  }
 ]
