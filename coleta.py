@@ -125,10 +125,15 @@ AVISO_ICE = "Conferir: notícia cita \"ice\" (pode ser haxixe, fora do escopo, o
 # títulos genéricos ("PRF apreende drogas em ônibus"): só entram se o texto completo citar substância monitorada
 RE_GENERICO = re.compile(r"\bdrogas?\b|entorpecentes?|narc[óo]ticos?|subst[âa]ncias?\s+(?:il[íi]citas|entorpecentes|psicoativas)", re.I)
 MAX_GENERICAS = 150                     # notícias de título genérico lidas por execução
+MAX_SEM_ORGAO = 150                     # notícias com substância no título mas órgão federal só no corpo (lidas por execução)
 DIAS_SEMANA = {"segunda": 0, "terca": 1, "quarta": 2, "quinta": 3, "sexta": 4, "sabado": 5, "domingo": 6}
 MESES_PT = {m: i for i, m in enumerate("janeiro fevereiro marco abril maio junho julho agosto setembro outubro "
                                        "novembro dezembro".split(), 1)}
 RE_ACAO = re.compile(r"apreen|apreend|ret[ée]m|retid|intercept|flagra|prend|pres[oa]s?\b|localiz|encontr|confisc", re.I)
+# Manchetes de precursores que não nomeiam o produto: "insumo usado para produzir cocaína", "carga de solvente",
+# "produto químico". O nome do produto e o órgão federal costumam aparecer só no corpo da notícia.
+RE_PREC_GEN = re.compile(r"insumos?\s+(?:qu[íi]mic|usad|utilizad|para)|produtos?\s+qu[íi]mic|subst[âa]ncias?\s+qu[íi]mic"
+                         r"|\bsolventes?\b|precursor(?:es)?\b|\bton[ée]is\b|\btambores\b", re.I)
 RE_DESCARTE = re.compile(
     r"incinera|palestra|capacita[çc][ãa]o|semin[áa]rio"
     # balanços e estatísticas (não são apreensões e duplicariam casos já contados)
@@ -164,7 +169,9 @@ TERMOS_BUSCA = ["ecstasy", "MDMA", "metanfetamina", "anfetamina", "LSD", "cetami
                 # escopo ampliado
                 "MD cristal", "tusi", "2C-B", "mefedrona", "catinona", "canabinoide sintético", "maconha sintética",
                 "droga K", "fentanil", "nitazeno", "tramadol", "DMT", "clonazepam", "benzodiazepínicos",
-                "efedrina", "BMK", "piperonal", "anidrido acético", "permanganato de potássio"]
+                "efedrina", "BMK", "piperonal", "anidrido acético", "permanganato de potássio",
+                # precursores descritos de forma genérica nas manchetes ("insumo", "produto químico", "solvente")
+                "insumo químico", "insumos químicos", "produtos químicos", "acetona", "hidróxido de potássio"]
 
 log = logging.getLogger("coleta")
 
@@ -216,6 +223,17 @@ def candidata_generica(texto: str, exige_orgao: bool) -> bool:
     if not (RE_GENERICO.search(texto) and RE_ACAO.search(texto)):
         return False
     return bool(RE_ORGAO.search(texto)) if exige_orgao else True
+
+
+def candidata_corpo(texto: str, exige_orgao: bool) -> bool:
+    """Casos em que só o corpo decide (o órgão federal é conferido no texto completo):
+    - manchete de precursor sem o nome do produto ("Choque apreende 14,5 t de insumo usado para produzir cocaína");
+    - manchete com substância monitorada, mas sem PF/PRF/Receita/FICCO ("Bope apreende 5 mil litros de acetato de etila")."""
+    if not texto or RE_DESCARTE.search(texto) or not RE_ACAO.search(texto):
+        return False
+    if RE_PREC_GEN.search(texto):
+        return True
+    return bool(RE_SUBST.search(texto)) and exige_orgao and not RE_ORGAO.search(texto)
 
 
 def data_do_fato(texto: str, data_pub) -> tuple[date | None, str | None]:
@@ -1188,6 +1206,12 @@ def descobrir(http: Http, fontes: str, desde: date, vistas: set, cont: dict) -> 
                     c["ler_corpo"] = True          # só fica se o texto completo citar substância monitorada
                     na_fila.add(c["url"])
                     fila.append(c)
+                elif cont.get("sem_orgao", 0) < MAX_SEM_ORGAO and candidata_corpo(txt_c, exige_orgao=exige):
+                    cont["sem_orgao"] = cont.get("sem_orgao", 0) + 1
+                    c["ler_corpo"] = True          # substância monitorada no texto completo...
+                    c["orgao_no_corpo"] = exige    # ...e, fora dos sites federais, PF/PRF/Receita/FICCO no texto
+                    na_fila.add(c["url"])
+                    fila.append(c)
         except Exception as e:  # uma fonte com problema não derruba as demais
             log.warning("%s: interrompida (%s)", nome, e)
         log.info("%-12s %d candidatas · %d laboratórios até aqui", nome, len(fila) - n0, len(cont.get("fila_labs", [])))
@@ -1219,6 +1243,9 @@ def executar(args):
         if repetida:
             continue
         if c.get("ler_corpo") and not RE_SUBST.search(texto):   # título genérico sem substância monitorada no texto
+            cont["irrelevantes"] += 1
+            continue
+        if c.get("orgao_no_corpo") and not RE_ORGAO.search(texto):   # sem participação federal citada no texto
             cont["irrelevantes"] += 1
             continue
         res = extrair(texto, c)
@@ -1382,6 +1409,8 @@ def modo_links(http, fila, est, desde, cont, seco, base):
                 txt = extrair_texto(r.text)
                 if c.get("ler_corpo"):
                     if not RE_SUBST.search(txt[:8000]):   # título genérico: só fica se o texto citar substância monitorada
+                        continue
+                    if c.get("orgao_no_corpo") and not RE_ORGAO.search(txt[:8000]):   # sem órgão federal no texto
                         continue
                     m = RE_SUBST.search(txt[:8000])
                     trecho = txt[max(0, m.start() - 250): m.start() + 350]

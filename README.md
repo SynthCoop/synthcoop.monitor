@@ -70,6 +70,7 @@ O script não publica no painel. Na segunda-feira, envie `dados/apreensoes.json`
 - **Rebite (anfetamina)**: só entra com 100 comprimidos ou mais. Porte e pequeno tráfico de rebite ficam fora; para LSD, ecstasy, MDA e MDMA o pequeno tráfico entra.
 - **Fonte "Oficial"**: só páginas gov.br da PF, PRF, Receita e MJ. Sites estaduais (ex.: pm.ce.gov.br) aparecem como "Oficial (outro órgão)" e precisam citar órgão federal.
 - **Balanços e estatísticas** ("em sete meses", "no ano", "balanço", "acumulado") são descartados: não são apreensões.
+- **Manchetes genéricas de precursores** ("insumo usado para produzir cocaína", "carga de solvente", "produto químico") e manchetes com substância mas sem órgão federal (ex.: "Bope apreende…") têm o texto completo lido: entram se o corpo citar a substância monitorada e PF, PRF, Receita ou FICCO.
 - **Busca complementar** só aceita matérias que citem o mesmo lugar do caso; títulos sem lugar identificável não geram busca.
 
 
