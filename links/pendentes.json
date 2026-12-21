@@ -1,1 +1,40 @@
-[]
+[
+ {
+  "url": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jRlhwNk1vRG4yUmlONWdKa0tvZGNaT0txMjNmVWZKaWhibXpOU3B1ckI3N0VMWEdXdm9BNzNvcnRwUzA2akNzNUxxcGtCOWt2WEdWR1RpTkdZNjZzMXhhOVRmTFBTVGVwLXFoU0taN3dUNlJKTFh4b3VnczU?oc=5",
+  "url_original": "https://news.google.com/rss/articles/CBMifEFVX3lxTE5jRlhwNk1vRG4yUmlONWdKa0tvZGNaT0txMjNmVWZKaWhibXpOU3B1ckI3N0VMWEdXdm9BNzNvcnRwUzA2akNzNUxxcGtCOWt2WEdWR1RpTkdZNjZzMXhhOVRmTFBTVGVwLXFoU0taN3dUNlJKTFh4b3VnczU?oc=5",
+  "titulo": "Foragido de Blumenau suspeito de liderar grupo de MDMA é preso na Espanha com apoio da PF",
+  "data_pub": "2026-12-21",
+  "fonte": "https://misturebas.com.br",
+  "tipo": "Imprensa",
+  "substancias": [
+   "Ecstasy/MDMA"
+  ],
+  "trecho": "",
+  "alerta_ice": false,
+  "data_fato": "",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "rota_origem": "",
+  "rota_destino": "",
+  "descoberto_em": "2026-12-21"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORktNa2RRbWJIYm10eTFvRlJvSHQ0dm5vdHFEcDQ2NkwxUzlibUN5NjVaMGNxZ3NNc3MxLXM5YXVzdGhyenlSdGlrOENUR3dYY084cXVpdnhZOHBjd3JWM1hVaUhkdkNNSWtRbDF0RHJmanhHRXNycGlRMW5WNWZMel8tV1dtbjBXM3ViUDU0NXRnX282aG9vSWlra3R0MWdtb25KOHRHdDYtWFBWN2U2OTZzUQ?oc=5",
+  "url_original": "https://news.google.com/rss/articles/CBMiswFBVV95cUxORktNa2RRbWJIYm10eTFvRlJvSHQ0dm5vdHFEcDQ2NkwxUzlibUN5NjVaMGNxZ3NNc3MxLXM5YXVzdGhyenlSdGlrOENUR3dYY084cXVpdnhZOHBjd3JWM1hVaUhkdkNNSWtRbDF0RHJmanhHRXNycGlRMW5WNWZMel8tV1dtbjBXM3ViUDU0NXRnX282aG9vSWlra3R0MWdtb25KOHRHdDYtWFBWN2U2OTZzUQ?oc=5",
+  "titulo": "Motorista é preso pela PRF com 168 kg de skunk e rebite na BR-364",
+  "data_pub": "2026-12-19",
+  "fonte": "https://newsrondonia.com.br",
+  "tipo": "Imprensa",
+  "substancias": [
+   "Anfetamina (rebite)"
+  ],
+  "trecho": "",
+  "alerta_ice": false,
+  "data_fato": "",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "rota_origem": "",
+  "rota_destino": "",
+  "descoberto_em": "2026-12-21"
+ }
+]
