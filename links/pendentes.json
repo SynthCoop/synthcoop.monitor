@@ -36,5 +36,43 @@
   "rota_origem": "",
   "rota_destino": "",
   "descoberto_em": "2026-12-21"
+ },
+ {
+  "url": "https://www.gov.br/prf/pt-br/noticias/estaduais/sergipe/2026/dezembro/prf-apreende-170-kg-de-drogas-durante-acao-na-br-101-em-santa-luzia-do-itanhy",
+  "url_original": "https://www.gov.br/prf/pt-br/noticias/estaduais/sergipe/2026/dezembro/prf-apreende-170-kg-de-drogas-durante-acao-na-br-101-em-santa-luzia-do-itanhy",
+  "titulo": "PRF apreende 170 kg de drogas durante ação na BR-101, em Santa Luzia do Itanhy",
+  "data_pub": "2026-12-21",
+  "fonte": "gov.br/prf",
+  "tipo": "Oficial",
+  "substancias": [
+   "Ecstasy/MDMA"
+  ],
+  "trecho": "PRF apreende 170 kg de drogas durante ação na BR-101, em Santa Luzia do Itanhy Maconha, cocaína, crack e ecstasy estavam no interior de um veículo abordado durante ação de policiamento orientada por inteligência; duas pessoas foram presas em flagrante A Polícia Rodoviária Federal (PRF) apreendeu, na manhã desta segunda-feira (21), aproximadamente 170 quilos de drogas durante uma ação de combate ao crime, na BR-101, em Santa Luzia do Itanhy. A ocorrência teve início por volta das 7h30, no km 167 da rodovia, quando uma equipe do Núcleo de Operações Especiais (NOE) abordou um veículo durante ativ",
+  "alerta_ice": false,
+  "data_fato": "2026-12-21",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "rota_origem": "",
+  "rota_destino": "",
+  "descoberto_em": "2026-12-23"
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQX2NRUlpjY21iY25DZUVMdEZ6Y09STkhFcGpaRjc4eVJ2OFhMOWJhZ3RVdDd6UU9jalEtWmlKTW9naXg4aGI3VGRrWk9aV0dPOGFSUWRzdlJRNmtDUXV6V01tVGgzUmFDSWRsWldLYU1mX0tZbUp6WFJxeVd1Rm5WQkdDNnNweE5KYmdtZFJvT29vbVVpcGxjd2w1T2xjeUJ0U09SNzlRTkR4YmR5ZTAydDZWSzVxd3M0N25kRkdqaDRiZ2h1MGQzem1qOXNTSFZtOWE1NEpOQ2o5aHM5eTMwZjc4TUdnWnRuQUcySS1sZzdqS01QanlhSmxn?oc=5",
+  "url_original": "https://news.google.com/rss/articles/CBMi-gFBVV95cUxQX2NRUlpjY21iY25DZUVMdEZ6Y09STkhFcGpaRjc4eVJ2OFhMOWJhZ3RVdDd6UU9jalEtWmlKTW9naXg4aGI3VGRrWk9aV0dPOGFSUWRzdlJRNmtDUXV6V01tVGgzUmFDSWRsWldLYU1mX0tZbUp6WFJxeVd1Rm5WQkdDNnNweE5KYmdtZFJvT29vbVVpcGxjd2w1T2xjeUJ0U09SNzlRTkR4YmR5ZTAydDZWSzVxd3M0N25kRkdqaDRiZ2h1MGQzem1qOXNTSFZtOWE1NEpOQ2o5aHM5eTMwZjc4TUdnWnRuQUcySS1sZzdqS01QanlhSmxn?oc=5",
+  "titulo": "Receita Federal e Polícia Civil apreendem mais de mil comprimidos de ecstasy em Mossoró/RN",
+  "data_pub": "2026-12-21",
+  "fonte": "gov.br",
+  "tipo": "Oficial",
+  "substancias": [
+   "Ecstasy/MDMA"
+  ],
+  "trecho": "",
+  "alerta_ice": false,
+  "data_fato": "",
+  "alerta_data": "",
+  "titulo_generico": false,
+  "rota_origem": "",
+  "rota_destino": "",
+  "descoberto_em": "2026-12-23"
  }
 ]
