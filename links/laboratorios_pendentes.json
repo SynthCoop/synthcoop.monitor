@@ -28,5 +28,31 @@
    "prensa"
   ],
   "riscos": []
+ },
+ {
+  "url": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNTV6LW9XVDRwRTdJTVh6VEpGYzJnOG5JU2FxbEljemxnZGVTTG5XMi1zOWRHX0hESDMzRWxkMHRXbWhyMzBDOWpXRkVvUlhYWDdKQUYzNUdZamhhamZseklKWFhadW9oV2NMZGNKYkwxTU1vbWEwWEtzMjdtclVNQzNiMzZObWdaeV9QbUJWanFQcFpITW5oaXF3cWg4dmdZOHE4ZUc3WjdYZ09hRVJidUFDV1h2U3RhajBIbW9ybWFzNmctLVI5QUxCQnhkS21TdFJYWGx2LXlYQQ?oc=5",
+  "url_original": "https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNTV6LW9XVDRwRTdJTVh6VEpGYzJnOG5JU2FxbEljemxnZGVTTG5XMi1zOWRHX0hESDMzRWxkMHRXbWhyMzBDOWpXRkVvUlhYWDdKQUYzNUdZamhhamZseklKWFhadW9oV2NMZGNKYkwxTU1vbWEwWEtzMjdtclVNQzNiMzZObWdaeV9QbUJWanFQcFpITW5oaXF3cWg4dmdZOHE4ZUc3WjdYZ09hRVJidUFDV1h2U3RhajBIbW9ybWFzNmctLVI5QUxCQnhkS21TdFJYWGx2LXlYQQ?oc=5",
+  "titulo": "FICCO/BA, FICCO/Porto Seguro e PMBA desarticulam laboratório de drogas em Porto Seguro/BA — Polícia Federal",
+  "fonte": "gov.br",
+  "tipo": "Oficial",
+  "data_pub": "2026-12-23",
+  "data_fato": "",
+  "alerta_data": "",
+  "trecho": "",
+  "so_titulo": true,
+  "ja_registrado": null,
+  "substancias": [],
+  "tipo_lab": "Não classificado",
+  "tipos_citados": [],
+  "grupo_droga": [
+   "Não identificada"
+  ],
+  "drogas_alvo": [],
+  "escala": "Não informado",
+  "tipo_local": "Outro/não informado",
+  "situacao": "Não informado",
+  "esfera": "Federal",
+  "equipamentos": [],
+  "riscos": []
  }
 ]

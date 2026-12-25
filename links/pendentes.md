@@ -1,4 +1,4 @@
-# Notícias candidatas — 4 casos, 4 links (atualizado em 23/12/2026 17:41)
+# Notícias candidatas — 4 casos, 4 links (atualizado em 25/12/2026 17:40)
 
 Cole este conteúdo no chat do Claude e peça: “extraia as apreensões destes casos e atualize o painel”.
 Notícias sobre casos que já estão no painel foram descartadas automaticamente.

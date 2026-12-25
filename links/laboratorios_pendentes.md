@@ -1,8 +1,12 @@
-# Laboratórios candidatos — 1 casos, 1 links (atualizado em 23/12/2026 17:32)
+# Laboratórios candidatos — 2 casos, 2 links (atualizado em 25/12/2026 17:33)
 
 Anexe laboratorios_pendentes.json no chat do Claude e peça: “atualize os laboratórios do painel”.
 
-## 1. 01/12/2026 · FICCO/BA, FICCO/Porto Seguro e PMBA desarticulam laboratório de drogas em Porto Seguro/BA
+## 1. 23/12/2026 · FICCO/BA, FICCO/Porto Seguro e PMBA desarticulam laboratório de drogas em Porto Seguro/BA — Polícia Federal
+LAB · tipo sugerido: **Não classificado** · escala: Não informado · local: Outro/não informado · droga-alvo: Não identificada · esfera: Federal
+- [Oficial · só título] gov.br: https://news.google.com/rss/articles/CBMi2gFBVV95cUxNNTV6LW9XVDRwRTdJTVh6VEpGYzJnOG5JU2FxbEljemxnZGVTTG5XMi1zOWRHX0hESDMzRWxkMHRXbWhyMzBDOWpXRkVvUlhYWDdKQUYzNUdZamhhamZseklKWFhadW9oV2NMZGNKYkwxTU1vbWEwWEtzMjdtclVNQzNiMzZObWdaeV9QbUJWanFQcFpITW5oaXF3cWg4dmdZOHE4ZUc3WjdYZ09hRVJidUFDV1h2U3RhajBIbW9ybWFzNmctLVI5QUxCQnhkS21TdFJYWGx2LXlYQQ?oc=5
+
+## 2. 01/12/2026 · FICCO/BA, FICCO/Porto Seguro e PMBA desarticulam laboratório de drogas em Porto Seguro/BA
 LAB · tipo sugerido: **Comprimidos** · escala: Não informado · local: Residência · droga-alvo: Cocaína/crack · esfera: Federal + Estadual
 Equipamentos citados: prensa
 **⚠️ Conferir data: texto diz 'terca-feira (22/12)', mas 22/12/2025 não cai nesse dia da semana; data no texto (22/12/2025) está 344 dias antes da publicação (01/12/2026).**
