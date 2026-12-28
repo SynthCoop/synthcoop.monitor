@@ -1,4 +1,4 @@
-# Laboratórios candidatos — 2 casos, 2 links (atualizado em 25/12/2026 17:33)
+# Laboratórios candidatos — 2 casos, 2 links (atualizado em 28/12/2026 15:04)
 
 Anexe laboratorios_pendentes.json no chat do Claude e peça: “atualize os laboratórios do painel”.
 
