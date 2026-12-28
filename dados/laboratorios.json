@@ -930,7 +930,7 @@
   "apreensoes_ligadas": [],
   "observacoes": "Laboratório indicado por motorista abordado com 8,8 kg; prensa industrial. Distinto do laboratório de Irecê de 20/11 (LAB26-015).",
   "lote": 2,
-  "novo": "Novo",
+  "novo": "",
   "atualizado_em": "2026-11-26T16:31:00-03:00"
  },
  {
@@ -979,7 +979,169 @@
   "apreensoes_ligadas": [],
   "observacoes": "Icoaraci; laboratório de preparo e embalagem de pasta de cocaína em área de mata de difícil acesso. Ninguém preso.",
   "lote": 2,
-  "novo": "Novo",
+  "novo": "",
   "atualizado_em": "2026-11-26T16:31:00-03:00"
+ },
+ {
+  "id": "LAB26-019",
+  "data": "2026-12-15",
+  "data_br": "15/12/2026",
+  "ano": 2026,
+  "mes": 12,
+  "uf": "RS",
+  "municipio": "Charqueadas",
+  "local": "Charqueadas/RS",
+  "cod_ibge": 4305355,
+  "tipo_lab": "Processamento, corte e embalagem",
+  "escala": "Não informado",
+  "tipo_local": "Outro/não informado",
+  "situacao": "Não informado",
+  "grupo_droga": [
+   "Cocaína/crack"
+  ],
+  "drogas_alvo": [
+   "Cocaína"
+  ],
+  "equipamentos": [
+   "prensa hidráulica"
+  ],
+  "insumos": [
+   "substâncias de corte (não especificadas)"
+  ],
+  "produto_apreendido": "Mais de 1 kg de cocaína (mistura; cerca de 1/3 seria cocaína pura)",
+  "capacidade": "Não informado",
+  "riscos": [],
+  "orgaos_envolvidos": "Polícia Civil do RS (Delegacia de Charqueadas)",
+  "esfera": "Estadual",
+  "operacao": "",
+  "presos": "Sim",
+  "n_presos": 2,
+  "adolescentes": 0,
+  "arma": "Sim",
+  "armas_txt": "Arma de fogo de uso permitido e munição de uso restrito (sem detalhes)",
+  "dinheiro": "Não informado",
+  "dinheiro_txt": "",
+  "tipo_fonte": "Imprensa",
+  "fonte_nome": "portaldenoticias.com.br",
+  "fonte_url": "https://www.portaldenoticias.com.br/noticia/45518/sao-jeronimo-rs/seguranca/policia-civil-desmantela-laboratorio-de-cocaina-e-prende-duas-pessoas-em-charqueadas.html",
+  "fontes_extra": [],
+  "confianca": "Média",
+  "apreensoes_ligadas": [],
+  "observacoes": "Laboratório de preparação, mistura e prensagem de cocaína; um homem e uma mulher presos em flagrante. Delegado Marco Schalmes. Data aproximada (publicação, 15/12).",
+  "lote": 3,
+  "novo": "",
+  "atualizado_em": "2026-12-18T09:40:00-03:00"
+ },
+ {
+  "id": "LAB26-020",
+  "data": "2026-12-14",
+  "data_br": "14/12/2026",
+  "ano": 2026,
+  "mes": 12,
+  "uf": "GO",
+  "municipio": "Catalão",
+  "local": "Bairro Conquista / Praça das Bandeiras, Catalão/GO",
+  "cod_ibge": 5205109,
+  "tipo_lab": "Processamento, corte e embalagem",
+  "escala": "Pequeno",
+  "tipo_local": "Residência",
+  "situacao": "Não informado",
+  "grupo_droga": [
+   "Cocaína/crack"
+  ],
+  "drogas_alvo": [
+   "Cocaína"
+  ],
+  "equipamentos": [
+   "balança de precisão"
+  ],
+  "insumos": [
+   "matéria-prima para preparo (não especificada)"
+  ],
+  "produto_apreendido": "≈ 2,6 kg de substâncias suspeitas e matéria-prima; 77 pedras",
+  "capacidade": "Não informado",
+  "riscos": [],
+  "orgaos_envolvidos": "Polícia Militar de Goiás (Força Tática do 18º BPM)",
+  "esfera": "Estadual",
+  "operacao": "",
+  "presos": "Sim",
+  "n_presos": 3,
+  "adolescentes": 0,
+  "arma": "Não",
+  "armas_txt": "Simulacro de arma de fogo",
+  "dinheiro": "Sim",
+  "dinheiro_txt": "R$ 536",
+  "tipo_fonte": "Imprensa",
+  "fonte_nome": "zapcatalao.com.br",
+  "fonte_url": "https://zapcatalao.com.br/forca-tatica-desarticula-refinaria-de-cocaina-e-causa-prejuizo-superior-a-r-200-mil-ao-trafico-em-catalao/",
+  "fontes_extra": [],
+  "confianca": "Média",
+  "apreensoes_ligadas": [],
+  "observacoes": "A PM chamou o local de 'refinaria de cocaína', mas a notícia não cita solventes nem conversão de pasta-base: classificado como preparo/corte. Apartamento usado para armazenar e preparar drogas. Três pessoas conduzidas (dois homens e uma mulher). Prejuízo estimado > R$ 200 mil. Data aproximada (publicação, 14/12).",
+  "lote": 3,
+  "novo": "",
+  "atualizado_em": "2026-12-18T09:40:00-03:00"
+ },
+ {
+  "id": "LAB26-021",
+  "data": "2026-12-22",
+  "data_br": "22/12/2026",
+  "ano": 2026,
+  "mes": 12,
+  "uf": "BA",
+  "municipio": "Porto Seguro",
+  "local": "Distrito de Arraial d'Ajuda, Porto Seguro/BA",
+  "cod_ibge": 2925303,
+  "tipo_lab": "Processamento, corte e embalagem",
+  "escala": "Não informado",
+  "tipo_local": "Outro/não informado",
+  "situacao": "Não informado",
+  "grupo_droga": [
+   "Cocaína/crack"
+  ],
+  "drogas_alvo": [
+   "Cocaína",
+   "Maconha"
+  ],
+  "equipamentos": [
+   "2 prensas hidráulicas"
+  ],
+  "insumos": [],
+  "produto_apreendido": "Quantidades 'expressivas' de cocaína e maconha (sem peso divulgado)",
+  "capacidade": "Não informado",
+  "riscos": [],
+  "orgaos_envolvidos": "FICCO/BA e FICCO/Porto Seguro + PMBA (CIPE/Central, CETO, 3ª Cia/8º BPM)",
+  "esfera": "Federal + Estadual",
+  "operacao": "",
+  "presos": "Sim",
+  "n_presos": 1,
+  "adolescentes": 0,
+  "arma": "Não informado",
+  "armas_txt": "",
+  "dinheiro": "Sim",
+  "dinheiro_txt": "Valor não informado",
+  "tipo_fonte": "Oficial",
+  "fonte_nome": "gov.br/pf",
+  "fonte_url": "https://www.gov.br/pf/pt-br/assuntos/noticias/2026/12/ficco-ba-ficco-porto-seguro-e-pmba-desarticulam-laboratorio-de-drogas-em-porto-seguro-ba",
+  "fontes_extra": [
+   {
+    "nome": "bnews.com.br",
+    "url": "https://www.bnews.com.br/noticias/policia/integrante-de-faccao-e-preso-em-imovel-que-fucionava-como-laboratorio-de-drogas-em-cidade-turistica-da-bahia.html"
+   },
+   {
+    "nome": "muitainformacao.com.br",
+    "url": "https://muitainformacao.com.br/cidades/laboratorio-de-drogas-e-desativado-durante-operacao-policial-que-prendeu-suspeito-em-arraial-dajuda/"
+   },
+   {
+    "nome": "bahianoticias.com.br",
+    "url": "https://www.bahianoticias.com.br/municipios/noticia/53932-ficco-e-pm-desmontam-laboratorio-de-drogas-em-porto-seguro"
+   }
+  ],
+  "confianca": "Alta",
+  "apreensoes_ligadas": [],
+  "observacoes": "Imóvel usado para preparar e distribuir drogas. Um homem preso em flagrante (integrante de facção); outro fugiu. Também apreendidos 3 celulares e 2 motocicletas. O coletor listou o caso duas vezes (data de publicação errada no 2º link).",
+  "lote": 4,
+  "novo": "Novo",
+  "atualizado_em": "2026-12-28T13:00:00-03:00"
  }
 ]

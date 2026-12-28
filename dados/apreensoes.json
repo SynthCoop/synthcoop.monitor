@@ -4348,6 +4348,10 @@
    {
     "nome": "blogdeassis.com.br",
     "url": "https://www.blogdeassis.com.br/2026/12/12/receita-federal-e-policia-civil-apreendem-mais-de-mil-comprimidos-de-ecstasy-em-mossoro-rn/483685/"
+   },
+   {
+    "nome": "tribunadonorte.com.br",
+    "url": "https://tribunadonorte.com.br/?p=973655"
    }
   ],
   "sintetica": "Sim",
@@ -4529,7 +4533,7 @@
   "classe": "Precursor químico",
   "tipo_ocorrencia": "Tráfico",
   "lote": 20,
-  "novo": "Novo",
+  "novo": "",
   "atualizado_em": "2026-12-18T09:50:00-03:00",
   "fontes_extra": [
    {
@@ -4582,7 +4586,7 @@
   "classe": "Precursor químico",
   "tipo_ocorrencia": "Tráfico",
   "lote": 20,
-  "novo": "Novo",
+  "novo": "",
   "atualizado_em": "2026-12-18T09:50:00-03:00",
   "fontes_extra": [
    {
@@ -4599,5 +4603,58 @@
   "destino": "Bolívia (via Corumbá/MS)",
   "destino_uf": "",
   "destino_pais": "Bolívia"
+ },
+ {
+  "id": "BR26-095-1",
+  "evento_id": "BR26-095",
+  "data": "2026-12-21",
+  "data_br": "21/12/2026",
+  "ano": 2026,
+  "mes": 12,
+  "instituicao": "PRF",
+  "orgaos_envolvidos": "PRF (Núcleo de Operações Especiais)",
+  "uf": "SE",
+  "municipio": "Santa Luzia do Itanhy",
+  "local": "BR-101, km 167, Santa Luzia do Itanhy/SE",
+  "modal": "Rodovia",
+  "substancia": "Ecstasy/MDMA",
+  "descricao": "20 comprimidos de ecstasy junto com ≈ 170 kg de maconha, cocaína e crack em carro abordado por ação de inteligência",
+  "qtd_kg": null,
+  "qtd_unidades": 20,
+  "unidade": "comprimidos",
+  "quantidade": "20 comprimidos",
+  "presos": "Sim",
+  "n_presos": 2,
+  "arma": "Não informado",
+  "dinheiro": "Não informado",
+  "tipo_fonte": "Oficial",
+  "fonte_nome": "gov.br/prf",
+  "fonte_url": "https://www.gov.br/prf/pt-br/noticias/estaduais/sergipe/2026/dezembro/prf-apreende-170-kg-de-drogas-durante-acao-na-br-101-em-santa-luzia-do-itanhy",
+  "observacoes": "Duas mulheres (condutora e passageira) presas em flagrante; a prisão se deve sobretudo às outras drogas (≈ 170 kg).",
+  "arma_detalhe": null,
+  "dinheiro_valor": null,
+  "presos_qtd": "2",
+  "armas": "Não informado",
+  "dinheiro_txt": "Valor não informado",
+  "classe": "Droga sintética",
+  "tipo_ocorrencia": "Não informado",
+  "lote": 21,
+  "novo": "Novo",
+  "atualizado_em": "2026-12-28T13:00:00-03:00",
+  "fontes_extra": [
+   {
+    "nome": "ocaju.com.br",
+    "url": "https://ocaju.com.br/prf-apreende-cerca-de-170-quilos-de-drogas-e-prende-duas-mulheres-na-br-101-em-santa-luzia-do-itanhy/"
+   }
+  ],
+  "sintetica": "Sim",
+  "confianca": "Alta",
+  "cod_ibge": null,
+  "origem": "",
+  "origem_uf": "",
+  "origem_pais": "",
+  "destino": "",
+  "destino_uf": "",
+  "destino_pais": ""
  }
 ]
